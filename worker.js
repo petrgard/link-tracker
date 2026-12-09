@@ -2,6 +2,13 @@
  * Link Tracker — clicks, conversions, revenue
  * Single-file Cloudflare Worker. No build step, no dependencies.
  *
+ * v28 (9 December 2026): re-adding a link that already exists now puts
+ * it back in the index if it had dropped out (two links created a few
+ * seconds apart could overwrite each other's index update, leaving a
+ * working link the dashboard never showed). Re-submitting such a link
+ * from the dashboard is the repair. An unlabelled re-submit also finds
+ * a dropped link by its slug instead of making a "-2" duplicate.
+ *
  * v27 (2 December 2026): same as v26, with each video's links folded
  * away by default; click "N links" under a title, or Show links, to open.
  *
@@ -996,6 +1003,8 @@ async function handleAdd(request, url, env) {
           400
         );
       }
+      // v28: the link may have dropped out of the index; put it back.
+      await addToIndex(env, wanted);
       return json({
         ok: true,
         existing: true,
@@ -1010,7 +1019,9 @@ async function handleAdd(request, url, env) {
     const same = existing.replace(/\/+$/, "") === destination.replace(/\/+$/, "");
     if (same || !videoId) {
       // The same destination, or a named link, which has no video to hang
-      // a second link off. Hand back what is already there.
+      // a second link off. Hand back what is already there, making sure
+      // the index still lists it (v28).
+      await addToIndex(env, slug);
       return json({
         ok: true,
         existing: true,
@@ -1042,7 +1053,21 @@ async function handleAdd(request, url, env) {
         400
       );
     }
-    slug = taken;
+    if (taken.existing) {
+      // v28: a link to this destination exists under the expected slug
+      // but siblingFor missed it because the index lost it. Re-index it
+      // and hand it back instead of making a duplicate.
+      await addToIndex(env, taken.slug);
+      return json({
+        ok: true,
+        existing: true,
+        link: `https://${linkHostFor(destination, env, url.hostname)}/v/${taken.slug}`,
+        slug: taken.slug,
+        label: labelOf(taken.slug),
+        destination,
+      });
+    }
+    slug = taken.slug;
   }
 
   const link = `https://${linkHostFor(destination, env, url.hostname)}/v/${slug}`;
@@ -1091,15 +1116,20 @@ async function siblingFor(env, videoSlug, destination) {
 
 // Finds a free slug for an additional link on a video. The label is the
 // one you typed, or the destination's name when you typed nothing, and a
-// number is appended only if that is taken too.
+// number is appended only if that is taken too. A candidate that already
+// points at the same destination is returned with existing: true, so a
+// link missing from the index is reused rather than duplicated (v28).
 async function nextFreeSlug(env, videoSlug, destination, typed) {
   const videoId = videoSlug.split(SLUG_SEP)[0];
   const base =
     slugify(String(typed || "").slice(0, 24)) || hostLabel(destination) || "b";
+  const want = destination.replace(/\/+$/, "");
 
   for (let n = 1; n <= 20; n++) {
     const candidate = `${videoId}${SLUG_SEP}${n === 1 ? base : `${base}-${n}`}`;
-    if (!(await env.TRACK_KV.get(`slug:${candidate}`))) return candidate;
+    const current = await env.TRACK_KV.get(`slug:${candidate}`);
+    if (!current) return { slug: candidate, existing: false };
+    if (current.replace(/\/+$/, "") === want) return { slug: candidate, existing: true };
   }
   return null;
 }
