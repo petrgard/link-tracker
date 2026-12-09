@@ -1,0 +1,33 @@
+# Deploy config for the live link tracker Worker.
+# Matches the Worker as it was deployed on 2 December 2026 (v27).
+
+name = "link-tracker"
+main = "worker.js"
+compatibility_date = "2026-08-26"
+
+# Keep the plain-text variables already set in the Cloudflare dashboard
+# (COOKIE_DOMAIN, DESTINATIONS, EXCLUDE_EMAILS, FALLBACK_URL, LINK_HOSTS).
+# They are deliberately NOT listed here: EXCLUDE_EMAILS holds email
+# addresses and must not go into git. Secrets (DASHBOARD_KEY, EVENT_KEY,
+# STRIPE_WEBHOOK_SECRET, YT_API_KEY) are always kept by wrangler deploy.
+keep_vars = true
+
+workers_dev = true
+
+routes = [
+  { pattern = "go.onezine.studio", custom_domain = true },
+  { pattern = "go.petrgardian.com", custom_domain = true },
+]
+
+# KV namespace "link-tracker-data"
+kv_namespaces = [
+  { binding = "TRACK_KV", id = "398ce8bed4514b59aa322cec8f17c51a" },
+]
+
+[observability]
+enabled = true
+head_sampling_rate = 1
+
+[observability.logs]
+enabled = true
+invocation_logs = true
