@@ -2,6 +2,12 @@
  * Link Tracker — clicks, conversions, revenue
  * Single-file Cloudflare Worker. No build step, no dependencies.
  *
+ * v29 (9 December 2026): the create form's Label box suggests the
+ * labels already used on links to the selected destination, most used
+ * first, leaving out the label a blank box would produce anyway. Built
+ * from the links the dashboard already loads: no new keys, no extra
+ * reads. A blank label, typed labels and /add are unchanged.
+ *
  * v28 (9 December 2026): re-adding a link that already exists now puts
  * it back in the index if it had dropped out (two links created a few
  * seconds apart could overwrite each other's index update, leaving a
@@ -1863,6 +1869,26 @@ function groupBand(videos, links, startGroup) {
   );
 }
 
+// v29: label suggestions for the create form, per destination. Counts
+// the labels on the links already loaded for this page, so it costs no
+// KV reads. A link matches a destination ignoring a trailing slash. The
+// label a blank box produces (hostLabel, e.g. "project") is left out,
+// since leaving the box empty already gives it. Most used first, then
+// alphabetical.
+function labelSuggestions(links, url) {
+  const want = url.replace(/\/+$/, "");
+  const skip = hostLabel(url);
+  const counts = new Map();
+  for (const l of links) {
+    if (!l.label || l.label === skip) continue;
+    if (l.destination.replace(/\/+$/, "") !== want) continue;
+    counts.set(l.label, (counts.get(l.label) || 0) + 1);
+  }
+  return [...counts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([label]) => label);
+}
+
 function renderDashboard(videos, links, days, defaultDestination, recovered, choices, key) {
   const totals = links.reduce(
     (acc, r) => {
@@ -2308,7 +2334,7 @@ function renderDashboard(videos, links, days, defaultDestination, recovered, cho
           ${(choices.length ? choices : [{ name: siteOf(defaultDestination) || "Default", url: defaultDestination }])
             .map(
               (d) =>
-                `<option value="${esc(d.url)}">${esc(d.name)}</option>`
+                `<option value="${esc(d.url)}" data-labels="${esc(labelSuggestions(links, d.url).join(","))}" data-default="${esc(hostLabel(d.url))}">${esc(d.name)}</option>`
             )
             .join("")}
           <option value="__other">Other…</option>
@@ -2319,7 +2345,8 @@ function renderDashboard(videos, links, days, defaultDestination, recovered, cho
       <div class="f-label">
         <label for="label">Label <span>optional</span></label>
         <input id="label" type="text" spellcheck="false"
-               placeholder="pin" autocomplete="off">
+               placeholder="pin" autocomplete="off" list="label-suggest">
+        <datalist id="label-suggest"></datalist>
       </div>
       <button type="button" id="create">Create link</button>
     </div>
@@ -2390,6 +2417,24 @@ function renderDashboard(videos, links, days, defaultDestination, recovered, cho
       if (!other.hidden) other.focus();
     });
   }
+
+  // v29: the Label box suggests labels already used on links to the
+  // selected destination. "Other…" carries none, so it shows none.
+  var suggest = document.getElementById('label-suggest');
+  function fillSuggestions() {
+    if (!suggest || !dest) return;
+    var opt = dest.options[dest.selectedIndex];
+    var raw = (opt && opt.getAttribute('data-labels')) || '';
+    suggest.textContent = '';
+    raw.split(',').forEach(function (l) {
+      if (!l) return;
+      var o = document.createElement('option');
+      o.value = l;
+      suggest.appendChild(o);
+    });
+  }
+  if (dest) dest.addEventListener('change', fillSuggestions);
+  fillSuggestions();
   var label = document.getElementById('label');
   var button = document.getElementById('create');
   var result = document.getElementById('result');
@@ -2453,6 +2498,19 @@ function renderDashboard(videos, links, days, defaultDestination, recovered, cho
           note = (data.title ? 'Added ' + data.title : 'Link created') + ':';
         }
         show(note, false, data.link);
+        // v29: a label typed here joins the suggestions straight away,
+        // without waiting for the next page load.
+        var typed = label && label.value.trim();
+        var opt = dest && dest.options[dest.selectedIndex];
+        if (typed && data.label && opt && opt.value !== '__other' &&
+            data.label !== opt.getAttribute('data-default')) {
+          var have = (opt.getAttribute('data-labels') || '').split(',').filter(Boolean);
+          if (have.indexOf(data.label) < 0) {
+            have.push(data.label);
+            opt.setAttribute('data-labels', have.join(','));
+            fillSuggestions();
+          }
+        }
         if (!data.existing) {
           input.value = '';
           if (label) label.value = '';

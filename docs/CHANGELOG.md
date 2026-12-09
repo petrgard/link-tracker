@@ -1,6 +1,11 @@
 # Changelog
 
-Newest first. v9–v24 reconstructed from the October build chat. v26–v28 are from the history comment at the top of `worker.js`; v25 from comments elsewhere in it (the header doesn't cover v25). Anything still marked **to fill** isn't recorded in `worker.js`.
+Newest first. v9–v24 reconstructed from the October build chat. v26–v28 are from the history comment at the top of `worker.js`; v25 from a code comment elsewhere in it (the header doesn't cover v25, and nothing else records it).
+
+## v29 — 9 December 2026
+- The create form's Label box suggests labels already used on links to the selected destination (`<datalist>`), most used first. The label a blank box produces for that destination (e.g. `project`) is left out. Switching destination swaps the list; "Other…" shows none. A newly created label joins the list straight away.
+- Built from the links the dashboard already loads: no new KV keys, no list calls, no extra reads.
+- Label stays free text and empty by default; blank and typed labels and `/add` behave as in v28.
 
 ## v28 — 9 December 2026
 First version shipped through git and the GitHub Action.
@@ -20,9 +25,8 @@ Last version deployed by pasting into the Cloudflare dashboard. Otherwise the sa
 - The dashboard no longer rewrites `index`. Added `reconcileIndex`, a one-time pass that restores slugs missing from `index`, then records that it has run (`migrated:v26`).
 - Redirects, `/add`, `/event` and `/stripe` unchanged from v25.
 
-## v25 — date not recorded (between October and 2 December 2026)
+## v25 — date unknown
 - A typed label on a video that already has a link creates that exact labelled link, e.g. `pin` for a pinned comment, even when the video already links to the same destination, so two placements of one offer are counted separately. Re-sending the same label returns the existing link; the same label to a different destination is refused.
-- **To fill:** any other v25 changes. Not recorded in `worker.js`.
 
 ## v24 — October 2026
 Destination dropdown (`DESTINATIONS` var) replaced free-text destination in the create form.
@@ -57,8 +61,12 @@ Fix for the free-tier daily KV list cap: `index` key replaces prefix listing; co
 ## v14
 Links grouped into YouTube long-form, Shorts and Other, with filterable subtotal cards.
 
-## v12–v13
-Published date from the YouTube API; bot filtering by user agent and `Accept` header. **To fill:** which of these is v13; not recorded in `worker.js`.
+## v13
+First click column next to Published. No data migration: first-click dates were already in the daily keys.
+
+## v12
+- Published column, from YouTube's publish date.
+- Bot filtering: hits with a crawler user agent or a non-HTML `Accept` header are not counted as clicks; they are tallied to `bots:{slug}`.
 
 ## v11
 Named non-YouTube links (Instagram, Facebook, newsletter).

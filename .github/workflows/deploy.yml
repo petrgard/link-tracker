@@ -13,14 +13,17 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Check worker.js parses
         run: node --check worker.js
 
       - name: Deploy
-        uses: cloudflare/wrangler-action@v3
+        # v4 runs on Node.js 24 but defaults to Wrangler 4; pinned to
+        # Wrangler 3 so the deploy itself is unchanged from v3 of the action.
+        uses: cloudflare/wrangler-action@v4
         with:
+          wranglerVersion: "3.90.0"
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: deploy
