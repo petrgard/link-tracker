@@ -56,3 +56,40 @@ finish() {
   [ "$FAIL" -eq 0 ] && rm -rf "$STATE"
   [ "$FAIL" -eq 0 ]
 }
+
+# ── shared by the form tests (v29, v30) ──────────────────────────────
+A=https://onezine.studio          # OneZine; blank label gives "onezine"
+B=https://project.petrgardian.com # Project Finder; blank label gives "project"
+
+# Links for both destinations, written straight to local KV with an index.
+# Trailing slashes on some, to check matching ignores them. pin is used
+# twice, newsletter once. Extra "slug|destination" pairs can be passed.
+seed_both() {
+  local seed=(
+    "AAAAAAAAAA1|$A"           "AAAAAAAAAA1~pin|$A/"      "AAAAAAAAAA1~project|$B"   "AAAAAAAAAA1~projectpin|$B"
+    "AAAAAAAAAA2|$A"           "AAAAAAAAAA2~pin|$A"       "AAAAAAAAAA2~onezine|$A"   "AAAAAAAAAA2~projectpin|$B/"
+    "AAAAAAAAAA3|$B"           "AAAAAAAAAA3~newsletter|$A"
+    "$@"
+  )
+  local idx="" e
+  for e in "${seed[@]}"; do
+    put "slug:${e%%|*}" "${e#*|}"
+    idx="$idx\"${e%%|*}\","
+  done
+  put index "[${idx%,}]"
+}
+
+# jsdom into the temp folder (not the repo); needs network.
+setup_jsdom() {
+  npm install --silent --prefix "$STATE/jsdom" jsdom >/dev/null 2>&1 || { echo "jsdom install failed"; exit 1; }
+  export JSDOM="$STATE/jsdom/node_modules/jsdom"
+}
+
+# dashboard_form <harness.cjs> → the harness's JSON for the live dashboard
+dashboard_form() {
+  curl -s "$BASE/dashboard?key=$KEY" > "$STATE/dash.html"
+  node "$ROOT/test/$1" "$STATE/dash.html"
+}
+
+# pick <json> <dotted.path> → JSON of that value
+pick() { node -e 'const o=JSON.parse(process.argv[1]);const v=process.argv[2].split(".").reduce((a,k)=>a&&a[k],o);console.log(JSON.stringify(v))' "$1" "$2"; }

@@ -2,6 +2,13 @@
 
 Newest first. v9–v24 reconstructed from the October build chat. v26–v28 are from the history comment at the top of `worker.js`; v25 from a code comment elsewhere in it (the header doesn't cover v25, and nothing else records it).
 
+## v30 — 9 December 2026
+- The Label suggestions are a dropdown drawn by the page, in the dashboard's own font, colours, border and radius, replacing v29's `<datalist>` (which Chrome drew as a black system box). The dashboard has no dark mode, so there is only the light style.
+- Opens on focus or click showing the selected destination's full list, most used first. Filters as you type; when nothing matches it shows a quiet "New label" hint instead of disappearing. Click or Enter picks, arrow keys move, Escape or a click outside closes. A × button clears the box. Nothing for "Other…".
+- Changing destination clears a label the new destination doesn't use (a leftover `projectpin` used to filter OneZine's list down to nothing); a label used on both stays.
+- Accessible as a combobox: `role="combobox"` on the input (which keeps its `<label>`), `listbox`/`option` on the list, `aria-expanded` and `aria-activedescendant`.
+- Same data and rules as v29: built from links already loaded, no new keys or reads, default labels left out, `/add` unchanged.
+
 ## v29 — 9 December 2026
 - The create form's Label box suggests labels already used on links to the selected destination (`<datalist>`), most used first. The label a blank box produces for that destination (e.g. `project`) is left out. Switching destination swaps the list; "Other…" shows none. A newly created label joins the list straight away.
 - Built from the links the dashboard already loads: no new KV keys, no list calls, no extra reads.

@@ -5,32 +5,9 @@
 # Needs network once to install jsdom into a temp folder (not the repo).
 source "$(dirname "$0")/_dev.sh"
 
-A=https://onezine.studio          # OneZine; blank label gives "onezine"
-B=https://project.petrgardian.com # Project Finder; blank label gives "project"
-
-# Seeded links for both destinations. Trailing slashes on some, to check
-# matching ignores them. pin is used twice, newsletter once.
-seed=(
-  "AAAAAAAAAA1|$A"           "AAAAAAAAAA1~pin|$A/"      "AAAAAAAAAA1~project|$B"   "AAAAAAAAAA1~projectpin|$B"
-  "AAAAAAAAAA2|$A"           "AAAAAAAAAA2~pin|$A"       "AAAAAAAAAA2~onezine|$A"   "AAAAAAAAAA2~projectpin|$B/"
-  "AAAAAAAAAA3|$B"           "AAAAAAAAAA3~newsletter|$A"
-)
-idx=""
-for e in "${seed[@]}"; do
-  put "slug:${e%%|*}" "${e#*|}"
-  idx="$idx\"${e%%|*}\","
-done
-put index "[${idx%,}]"
-
-JSDOM_DIR="$STATE/jsdom"
-npm install --silent --prefix "$JSDOM_DIR" jsdom >/dev/null 2>&1 || { echo "jsdom install failed"; exit 1; }
-export JSDOM="$JSDOM_DIR/node_modules/jsdom"
-
-form() {
-  curl -s "$BASE/dashboard?key=$KEY" > "$STATE/dash.html"
-  node "$ROOT/test/v29-form.cjs" "$STATE/dash.html"
-}
-pick() { node -e 'const o=JSON.parse(process.argv[1]);const v=process.argv[2].split(".").reduce((a,k)=>a&&a[k],o);console.log(JSON.stringify(v))' "$1" "$2"; }
+seed_both
+setup_jsdom
+form() { dashboard_form v29-form.cjs; }
 
 start_dev
 echo "v29 label suggestions"
@@ -40,7 +17,7 @@ pf=$(pick "$f" "by_choice.Project Finder")
 ot=$(pick "$f" "by_choice.Other…")
 echo "  OneZine: $oz   Project Finder: $pf   Other: $ot"
 
-check "Label input is wired to the datalist"     has "$(pick "$f" input_list_attr)" label-suggest
+check "Label input is wired to its suggestion list" has "$(pick "$f" input_list_attr)" label-list
 check "Label box empty by default"               [ "$(pick "$f" label_value)" = '""' ]
 check "first choice's list shown on load"        [ "$(pick "$f" initial)" = "$oz" ]
 check "OneZine: pin first, then newsletter"      [ "$oz" = '["pin","newsletter"]' ]

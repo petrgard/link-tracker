@@ -1,6 +1,6 @@
 # Architecture
 
-Current as of **v29 (9 December 2026)**. Carried over from the v24 handoff (1 December 2026) and updated where v25–v29 are known to differ. Sections marked **unverified** should be checked against `worker.js` and corrected.
+Current as of **v30 (9 December 2026)**. Carried over from the v24 handoff (1 December 2026) and updated where v25–v30 are known to differ. Sections marked **unverified** should be checked against `worker.js` and corrected.
 
 ## Shape
 
@@ -35,7 +35,8 @@ https://{host}/v/{videoId}~{label}    each additional link (label from the form,
 
 - Fields: YouTube link or name, Destination (dropdown from `DESTINATIONS`, plus "Other…" for a one-off URL), Label (optional free text), Create link. Submits to `POST /add`.
 - Blank label: the first link on a video gets the bare video ID; another destination on the same video gets that destination's host label (e.g. `project` for Project Finder). A typed label (e.g. `pin`) makes a separate link for another placement.
-- Label suggestions (v29): the Label box has a `<datalist>` of labels already used on links to the selected destination (matched by URL, trailing slash ignored), most used first, alphabetical on ties. The label a blank box would produce is left out. Built in `labelSuggestions()` from the links the dashboard has already loaded, so it costs no KV reads; each destination's list travels as `data-labels` on its `<option>` and is swapped on change. "Other…" shows none. A label typed and created in the form joins its destination's list straight away; otherwise new labels appear on the next page load.
+- Label suggestions (v29 data, v30 dropdown): the Label box suggests labels already used on links to the selected destination (matched by URL, trailing slash ignored), most used first, alphabetical on ties. The label a blank box would produce is left out. Built in `labelSuggestions()` from the links the dashboard has already loaded, so it costs no KV reads; each destination's list travels as `data-labels` on its `<option>` (with its default label in `data-default`). A label typed and created in the form joins its destination's list straight away; otherwise new labels appear on the next page load.
+- The dropdown (v30) is drawn by the page's own script (`#label-list`, no library), styled like the other inputs. Focus or click opens it with the full list; typing filters it, with a "New label" hint when nothing matches; arrows move, Enter or click picks (Enter on a pick doesn't submit the form), Escape or a click outside closes; a × button clears the box. "Other…" shows nothing. Changing destination clears a label the new destination doesn't use and keeps one used on both. ARIA: `combobox` input, `listbox`/`option` list, `aria-expanded`, `aria-activedescendant`.
 
 Unknown slugs redirect to `FALLBACK_URL` with no error, so a mistyped or unregistered link looks like it works but counts nothing. Query strings are dropped: neither recorded nor forwarded (confirmed live 1 December 2026).
 

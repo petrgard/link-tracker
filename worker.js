@@ -2,6 +2,14 @@
  * Link Tracker — clicks, conversions, revenue
  * Single-file Cloudflare Worker. No build step, no dependencies.
  *
+ * v30 (9 December 2026): the Label suggestions are a dropdown drawn by
+ * the page in the dashboard's own style instead of the browser's
+ * datalist box. It opens on focus showing the destination's full list,
+ * filters as you type (with a "New label" hint when nothing matches),
+ * takes arrow keys, Enter and Escape, and has a clear button. Changing
+ * destination clears a label the new destination doesn't use, so a
+ * leftover label no longer hides the list. Same data and rules as v29.
+ *
  * v29 (9 December 2026): the create form's Label box suggests the
  * labels already used on links to the selected destination, most used
  * first, leaving out the label a blank box would produce anyway. Built
@@ -2099,6 +2107,34 @@ function renderDashboard(videos, links, days, defaultDestination, recovered, cho
     padding: 10px 12px;
   }
   .add input:focus { outline: 2px solid var(--live); outline-offset: -1px; }
+  /* v30: the Label box's own suggestion dropdown */
+  .add .combo { position: relative; }
+  .add .combo input { padding-right: 32px; }
+  .add .combo-clear {
+    position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+    width: 24px; height: 24px; padding: 0;
+    font: 18px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
+    letter-spacing: 0; text-transform: none;
+    color: var(--muted); background: transparent; border: 0; border-radius: 4px;
+  }
+  .add .combo-clear:hover { color: var(--ink); background: #f0f0ea; }
+  .add .combo-clear[hidden] { display: none; }
+  .add .combo-list {
+    position: absolute; left: 0; top: calc(100% + 4px); z-index: 20;
+    min-width: 100%; max-height: 240px; overflow-y: auto;
+    margin: 0; padding: 4px; list-style: none;
+    font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--ink); background: var(--paper);
+    border: 1px solid var(--line); border-radius: 4px;
+    box-shadow: 0 6px 18px rgba(16, 19, 26, .08);
+  }
+  .add .combo-list[hidden] { display: none; }
+  .add .combo-list li {
+    padding: 7px 10px; border-radius: 3px; cursor: pointer; white-space: nowrap;
+  }
+  .add .combo-list li[aria-selected="true"] { background: #f0f0ea; }
+  .add .combo-list li:hover { background: #f0f0ea; }
+  .add .combo-list li.hint { color: var(--muted); cursor: default; background: transparent; }
   .add button {
     font: 600 12px/1 system-ui, -apple-system, "Segoe UI", sans-serif;
     letter-spacing: .06em; text-transform: uppercase;
@@ -2343,10 +2379,17 @@ function renderDashboard(videos, links, days, defaultDestination, recovered, cho
                placeholder="https://..." autocomplete="off">
       </div>
       <div class="f-label">
-        <label for="label">Label <span>optional</span></label>
-        <input id="label" type="text" spellcheck="false"
-               placeholder="pin" autocomplete="off" list="label-suggest">
-        <datalist id="label-suggest"></datalist>
+        <label for="label" id="label-name">Label <span>optional</span></label>
+        <div class="combo">
+          <input id="label" type="text" spellcheck="false"
+                 placeholder="pin" autocomplete="off"
+                 role="combobox" aria-autocomplete="list" aria-expanded="false"
+                 aria-controls="label-list">
+          <button type="button" class="combo-clear" id="label-clear"
+                  aria-label="Clear label" hidden>×</button>
+          <ul class="combo-list" id="label-list" role="listbox"
+              aria-labelledby="label-name" hidden></ul>
+        </div>
       </div>
       <button type="button" id="create">Create link</button>
     </div>
@@ -2418,23 +2461,147 @@ function renderDashboard(videos, links, days, defaultDestination, recovered, cho
     });
   }
 
-  // v29: the Label box suggests labels already used on links to the
-  // selected destination. "Other…" carries none, so it shows none.
-  var suggest = document.getElementById('label-suggest');
+  // v29/v30: the Label box suggests labels already used on links to the
+  // selected destination (from the option's data-labels, most used
+  // first). v30 draws its own dropdown instead of a browser datalist.
+  // Opening shows the full list; typing filters it. "Other…" has none.
+  var list = document.getElementById('label-list');
+  var clearBtn = document.getElementById('label-clear');
+  var labelInput = document.getElementById('label');
+  var active = -1;     // index of the highlighted option, -1 for none
+  var filtering = false; // true once the user types; opening shows all
+
+  function labelsForDest() {
+    var opt = dest && dest.options[dest.selectedIndex];
+    if (!opt || opt.value === '__other') return [];
+    return (opt.getAttribute('data-labels') || '').split(',').filter(Boolean);
+  }
+  function optionItems() {
+    return list ? list.querySelectorAll('li[role="option"]:not(.hint)') : [];
+  }
+  function setActive(i) {
+    var items = optionItems();
+    active = items.length ? Math.max(-1, Math.min(i, items.length - 1)) : -1;
+    for (var k = 0; k < items.length; k++) {
+      items[k].setAttribute('aria-selected', k === active ? 'true' : 'false');
+    }
+    if (active >= 0) {
+      labelInput.setAttribute('aria-activedescendant', items[active].id);
+      if (items[active].scrollIntoView) items[active].scrollIntoView({ block: 'nearest' });
+    } else {
+      labelInput.removeAttribute('aria-activedescendant');
+    }
+  }
+  function closeList() {
+    if (!list) return;
+    list.hidden = true;
+    labelInput.setAttribute('aria-expanded', 'false');
+    labelInput.removeAttribute('aria-activedescendant');
+    active = -1;
+  }
+  function openList() {
+    if (!list) return;
+    var all = labelsForDest();
+    var typed = labelInput.value.trim().toLowerCase();
+    if (!all.length && !typed) { closeList(); return; }
+    if (dest && dest.value === '__other') { closeList(); return; }
+    var shown = filtering && typed
+      ? all.filter(function (l) { return l.toLowerCase().indexOf(typed) >= 0; })
+      : all;
+    list.textContent = '';
+    shown.forEach(function (l, i) {
+      var li = document.createElement('li');
+      li.id = 'label-opt-' + i;
+      li.setAttribute('role', 'option');
+      li.setAttribute('aria-selected', 'false');
+      li.textContent = l;
+      li.addEventListener('mousedown', function (e) {
+        e.preventDefault(); // keep focus in the box
+        pickLabel(l);
+      });
+      list.appendChild(li);
+    });
+    if (!shown.length) {
+      var hint = document.createElement('li');
+      hint.className = 'hint';
+      hint.setAttribute('role', 'option');
+      hint.setAttribute('aria-disabled', 'true');
+      hint.textContent = 'New label';
+      list.appendChild(hint);
+    }
+    list.hidden = false;
+    labelInput.setAttribute('aria-expanded', 'true');
+    setActive(-1);
+  }
+  function updateClear() {
+    if (clearBtn) clearBtn.hidden = !labelInput.value;
+  }
+  function pickLabel(l) {
+    labelInput.value = l;
+    filtering = false;
+    updateClear();
+    closeList();
+  }
+  // Called after the data changes (destination switched, label created).
   function fillSuggestions() {
-    if (!suggest || !dest) return;
-    var opt = dest.options[dest.selectedIndex];
-    var raw = (opt && opt.getAttribute('data-labels')) || '';
-    suggest.textContent = '';
-    raw.split(',').forEach(function (l) {
-      if (!l) return;
-      var o = document.createElement('option');
-      o.value = l;
-      suggest.appendChild(o);
+    if (list && !list.hidden) openList();
+  }
+
+  if (labelInput && list) {
+    labelInput.addEventListener('focus', function () { filtering = false; openList(); });
+    labelInput.addEventListener('click', function () {
+      if (list.hidden) { filtering = false; openList(); }
+    });
+    labelInput.addEventListener('input', function () {
+      filtering = true; updateClear(); openList();
+    });
+    labelInput.addEventListener('blur', closeList);
+    // Registered before the form's Enter-to-submit handler, so picking
+    // with Enter can stop it from submitting.
+    labelInput.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (list.hidden) { filtering = false; openList(); }
+        var n = optionItems().length;
+        if (!n) return;
+        if (e.key === 'ArrowDown') setActive(active < n - 1 ? active + 1 : 0);
+        else setActive(active > 0 ? active - 1 : n - 1);
+      } else if (e.key === 'Enter' && !list.hidden && active >= 0) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        pickLabel(optionItems()[active].textContent);
+      } else if (e.key === 'Escape' && !list.hidden) {
+        e.preventDefault();
+        closeList();
+      } else if (e.key === 'Tab') {
+        closeList();
+      }
+    });
+    document.addEventListener('mousedown', function (e) {
+      if (!labelInput.parentNode.contains(e.target)) closeList();
     });
   }
-  if (dest) dest.addEventListener('change', fillSuggestions);
-  fillSuggestions();
+  if (clearBtn) {
+    clearBtn.addEventListener('mousedown', function (e) { e.preventDefault(); });
+    clearBtn.addEventListener('click', function () {
+      labelInput.value = '';
+      updateClear();
+      filtering = false;
+      labelInput.focus();
+      openList();
+    });
+  }
+  // A label the new destination doesn't use is cleared, so a leftover
+  // such as projectpin can't hide OneZine's list. One used on both stays.
+  if (dest) dest.addEventListener('change', function () {
+    if (labelInput && labelInput.value &&
+        labelsForDest().indexOf(labelInput.value.trim()) < 0) {
+      labelInput.value = '';
+    }
+    filtering = false;
+    updateClear();
+    fillSuggestions();
+  });
   var label = document.getElementById('label');
   var button = document.getElementById('create');
   var result = document.getElementById('result');
@@ -2514,6 +2681,7 @@ function renderDashboard(videos, links, days, defaultDestination, recovered, cho
         if (!data.existing) {
           input.value = '';
           if (label) label.value = '';
+          updateClear();
         }
       })
       .catch(function () { show('Network error. Try again.', true); })

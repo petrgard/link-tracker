@@ -39,10 +39,12 @@ Tests (run from the repo root, each takes about a minute, prints `ok`/`FAIL` per
 ```
 test/v28-index-repair.sh         # re-submitting restores a link missing from the index; no -2 duplicates
 test/v29-label-suggestions.sh    # Label suggestions per destination, plus /add and v28 regressions
+test/v30-label-combobox.sh       # the Label dropdown: destination switch, keys, ×, ARIA, Other…
 ```
 
 - `test/_dev.sh` holds the shared helpers: a temp folder for local KV, `wrangler dev` on port 8799 (override with `PORT=`), `DASHBOARD_KEY=testkey`, and `DESTINATIONS` set to OneZine and Project Finder. The temp folder is deleted when every check passes and kept (path printed in the log) when one fails.
-- The v29 test runs the dashboard page's own script in jsdom (`test/v29-form.cjs`) to check the dropdown swap. jsdom is installed into the temp folder on each run, so it needs network access; nothing is added to the repo.
+- `_dev.sh` also has the form tests' shared seed (`seed_both`: links for OneZine and Project Finder) and jsdom helpers.
+- The v29 and v30 tests run the dashboard page's own script in jsdom (`test/v29-form.cjs`, `test/v30-form.cjs`) to drive the Label dropdown. jsdom checks behaviour, not looks: styling is checked by eye on the dashboard. jsdom is installed into the temp folder on each run, so it needs network access; nothing is added to the repo.
 - Creating a link makes one YouTube oEmbed request for the (fake) video ID; that's expected.
 
 ## Checking a link without counting a click
