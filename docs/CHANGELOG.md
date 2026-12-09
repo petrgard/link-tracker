@@ -1,0 +1,76 @@
+# Changelog
+
+Newest first. v9–v24 reconstructed from the October build chat. v26–v28 are from the history comment at the top of `worker.js`; v25 from comments elsewhere in it (the header doesn't cover v25). Anything still marked **to fill** isn't recorded in `worker.js`.
+
+## v28 — 9 December 2026
+First version shipped through git and the GitHub Action.
+- Re-submitting an existing link from the dashboard (or `POST /add`) now restores it to the `index` if it had dropped out. Covers labelled and unlabelled links. Costs one extra KV read when already listed, no write.
+- Unlabelled re-submits no longer create a duplicate like `~b-2` when the matching link had dropped out of the index; they return the existing link.
+- Prompted by: `incidents/2026-12-09-links-missing-from-dashboard.md`.
+
+## v27 — 2 December 2026
+Last version deployed by pasting into the Cloudflare dashboard. Otherwise the same as v26.
+- Each video's links are folded away by default on the dashboard; click "N links" under a title, or Show links, to open them.
+
+## v26 — 2 December 2026
+- The dashboard lists every link again: one entry per video, with its links (description, pinned comment) underneath.
+- Removed the 65-link cap. Up to v25 each link cost about 13 separate KV reads against the 1,000-calls-per-request limit, so the dashboard showed only the newest 65 links. Adding pinned-comment links to 31 videos on 1 December pushed every older link off the page, which looked like lost history; the click keys were all still there. Per-link keys are now read with KV bulk reads (up to 100 keys per call, counted as one call).
+- The "Recent hits" link works.
+- Video data cached in one key, `ytcache` (refreshed every 6 hours); the old per-video `yt:{video_id}` keys are left to expire.
+- The dashboard no longer rewrites `index`. Added `reconcileIndex`, a one-time pass that restores slugs missing from `index`, then records that it has run (`migrated:v26`).
+- Redirects, `/add`, `/event` and `/stripe` unchanged from v25.
+
+## v25 — date not recorded (between October and 2 December 2026)
+- A typed label on a video that already has a link creates that exact labelled link, e.g. `pin` for a pinned comment, even when the video already links to the same destination, so two placements of one offer are counted separately. Re-sending the same label returns the existing link; the same label to a different destination is refused.
+- **To fill:** any other v25 changes. Not recorded in `worker.js`.
+
+## v24 — October 2026
+Destination dropdown (`DESTINATIONS` var) replaced free-text destination in the create form.
+
+## v23
+Each destination's links served from a matching branded hostname (`go.onezine.studio` / `go.petrgardian.com`); cross-domain cookie handoff for the finder removed.
+
+## v22
+Several separately tracked links per video via `videoId~label` slugs.
+
+## v21
+Multi-site tracking: cross-domain cookie/URL handoff for `project.petrgardian.com`, plus `finder-worker-snippet.js` for the finder's Worker.
+
+## v20
+Restored link creation, accidentally deleted in the v19 edit.
+
+## v19
+Fix for the 1,000-KV-operations-per-request limit: daily history and YouTube video data consolidated into single keys, bounded rows, backfill.
+
+## v18
+Publish gate: clicks before a video is public are not counted.
+
+## v17
+Network-level (ASN) filtering of datacentre traffic; `/hits` diagnostic log.
+
+## v16
+`EXCLUDE_EMAILS` to drop Petr's own Stripe test purchases.
+
+## v15
+Fix for the free-tier daily KV list cap: `index` key replaces prefix listing; consolidated revenue keys; `first:{slug}` stamp.
+
+## v14
+Links grouped into YouTube long-form, Shorts and Other, with filterable subtotal cards.
+
+## v12–v13
+Published date from the YouTube API; bot filtering by user agent and `Accept` header. **To fill:** which of these is v13; not recorded in `worker.js`.
+
+## v11
+Named non-YouTube links (Instagram, Facebook, newsletter).
+
+## v10
+Paste-a-YouTube-URL form creates tracking links.
+
+## v1–v9 — late August 2026
+Built in the "Replicating RevTrack platform" chat (OneZine project).
+- `/v/{videoId}` links; a click sets the `oz_vref` attribution cookie on `.onezine.studio`.
+- Stripe webhook at `/stripe` for `checkout.session.completed`: never counts a session twice, keeps revenue per currency.
+- Preview counter written by the main OneZine Worker's `/api/submit-zine` into the shared KV.
+- Dashboard behind `DASHBOARD_KEY`: titles and thumbnails from YouTube oEmbed, views and CTR from the YouTube Data API, sparklines, sortable columns, "Tracking since".
+- Vanity links tried in v4/v5 and reverted. Bulk description updating deferred.
+- Known from the start: `bump()` read-modify-write can lose a click under concurrency.
