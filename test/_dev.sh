@@ -15,10 +15,15 @@ cd "$ROOT" || exit 1
 
 put() { npx --yes wrangler kv key put --local --persist-to "$STATE" --binding TRACK_KV "$1" "$2" >/dev/null 2>&1; }
 get() { npx --yes wrangler kv key get --local --persist-to "$STATE" --binding TRACK_KV "$1" 2>/dev/null; }
+# keys → every key name in the local KV, one per line, sorted
+keys() {
+  npx --yes wrangler kv key list --local --persist-to "$STATE" --binding TRACK_KV 2>/dev/null |
+    node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{for(const k of JSON.parse(s))console.log(k.name)})' | sort
+}
 
 start_dev() {
   npx --yes wrangler dev --local --persist-to "$STATE" --port "$PORT" \
-    --var "DASHBOARD_KEY:$KEY" --var "DESTINATIONS:$DESTS" \
+    --var "DASHBOARD_KEY:$KEY" --var "DESTINATIONS:$DESTS" "${DEV_VARS[@]}" \
     > "$STATE/dev.log" 2>&1 &
   DEV=$!
   for _ in $(seq 1 60); do

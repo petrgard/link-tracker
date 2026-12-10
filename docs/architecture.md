@@ -1,6 +1,6 @@
 # Architecture
 
-Current as of **v30 (9 December 2026)**. Carried over from the v24 handoff (1 December 2026) and updated where v25–v30 are known to differ. Sections marked **unverified** should be checked against `worker.js` and corrected.
+Current as of **v31 (10 December 2026)**. Carried over from the v24 handoff (1 December 2026) and updated where v25–v31 are known to differ. Sections marked **unverified** should be checked against `worker.js` and corrected.
 
 ## Shape
 
@@ -46,10 +46,10 @@ Unknown slugs redirect to `FALLBACK_URL` with no error, so a mistyped or unregis
 |---|---|---|
 | `GET /v/{slug}` | Redirect and count | none |
 | `GET /dashboard?key=` | Dashboard; one row per video, links folded underneath (v27) | `DASHBOARD_KEY` |
-| `POST /add` | Create a link. JSON `{key, url, destination, label}` → `{ok, existing, link, slug, label, destination}` | `DASHBOARD_KEY` in body |
+| `POST /add` | Create a link. JSON `{key, url, destination, label}` → `{ok, existing, link, slug, label, destination}`. For a YouTube video also writes `added:{videoId}` (v31) | `DASHBOARD_KEY` in body |
 | `POST /event` | Signup from the finder Worker (email arrives hashed; 30-day dedupe) | `X-Event-Key` |
 | `POST /stripe` | Stripe webhook | Stripe signature |
-| `GET /hits?key=` | Last 60 requests, diagnostic | `DASHBOARD_KEY` |
+| `GET /hits?key=` | Read-only: the last 60 requests as of v30, frozen since v31. Live hit lines are in Workers Logs | `DASHBOARD_KEY` |
 | `GET /health` | Returns `ok` | none |
 
 ## KV keys
@@ -61,22 +61,33 @@ Unknown slugs redirect to `FALLBACK_URL` with no error, so a mistyped or unregis
 | `clicks:{slug}` | All-time click count |
 | `daily:{slug}` | Daily history, capped rows |
 | `first:{slug}` | Date of first counted click |
-| `bots:{slug}` | Filtered-hit count |
+| `bots:{slug}` | Filtered-hit count up to v30. **Frozen since v31**, no longer written; never shown on the dashboard |
 | `signup:{slug}`, `conv:{slug}`, `rev:{slug}` | Signups, sales, revenue by currency |
-| `hits`, `hits:ok` | Rolling request logs (60 entries) |
+| `hits`, `hits:ok` | Rolling request logs (60 entries) up to v30. **Frozen since v31**; read only by `/hits` |
+| `added:{videoId}` | v31. Time (ms) of the last `POST /add` for that video; 5-minute TTL. Clicks less than 3 minutes after it don't count |
+| `live:{videoId}` | `1` once the video is public; `-` with a 10-minute TTL while not |
+| `prev:{slug}` | Zine previews, written by onezine-worker, shown as Previews on the dashboard |
 | video data | One consolidated key per video (since v19) — **unverified** exact name |
 
 ## Click path
 
-1. Look up `slug:{slug}`; unknown → 302 to `FALLBACK_URL`.
-2. Classify: datacentre ASN, crawler user agent or non-HTML `Accept` → counted as bot, not click. Video not yet public → not counted.
-3. 302 to the destination with a 90-day `oz_vref` attribution cookie on `.onezine.studio`.
-4. Counters updated after the response (`waitUntil`).
+1. Look up `slug:{slug}`; unknown → log `unknown link`, 302 to `FALLBACK_URL`.
+2. 302 to the destination with a 90-day `oz_vref` attribution cookie (domain from the host the link was served on).
+3. After the response (`waitUntil`), decide whether it counts. First rule that applies wins:
+   - no user agent; crawler user agent; `Accept` without `text/html`; datacentre ASN (`classify`);
+   - `own-site referer`: Referer host is or ends with a domain from `LINK_HOSTS` or the serving host, minus the first label (v31);
+   - then one `Promise.all` reads `live:{videoId}` (via `isLive`), `added:{videoId}`, `clicks:{slug}`, `daily:{slug}`;
+   - `video not public yet`; `within 3 min of link creation` (video links only, v31).
+4. One JSON line to Workers Logs (`event: "hit"`, slug, ok, reason, asn, org, country, ua, accept, ref, sec-fetch-site) for every request, counted or not.
+5. Counted only: write `clicks:` and `daily:`, and `first:` on the link's first click. Nothing else is written per click (`live:` may be written by `isLive`, at most once per video while it's cached).
+
+KV writes per request since v31: counted click 2 (3 on a link's first click), anything else 0, `POST /add` one more than before.
 
 ## Known weaknesses
 
 - **Lost counts:** KV has no atomic increment; two simultaneous clicks can lose one.
 - **Index race:** two links created within seconds can overwrite each other's `index` update, so a link exists but isn't on the dashboard. Since v28 re-submitting the link from the dashboard restores it. See `incidents/2026-12-09-links-missing-from-dashboard.md`.
 - **Silent fallback:** unregistered slugs redirect instead of erroring.
-- **Short logs:** 60 entries.
+- **Short logs:** Workers Logs keeps hit lines 3 days on the free plan (200,000 events a day).
+- **Link checks after the quiet period:** a check more than 3 minutes after `/add`, with a non-own-site Referer from a home ISP, still counts. So does a real viewer arriving from one of our own pages.
 - **Shared YouTube quota:** 10,000 units/day.

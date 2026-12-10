@@ -2,6 +2,17 @@
 
 Newest first. v9–v24 reconstructed from the October build chat. v26–v28 are from the history comment at the top of `worker.js`; v25 from a code comment elsewhere in it (the header doesn't cover v25, and nothing else records it).
 
+## v31 — 10 December 2026
+Cuts KV writes (the free plan's 1,000 a day was hit on 8, 9 and 10 December) and stops link checks counting as clicks. See `incidents/2026-12-10-kv-write-limit-and-link-check-clicks.md` and `decisions/0004-hit-log-in-workers-logs.md`.
+- Hits that don't count write nothing to KV. The `bots:{slug}` bump and the `hits` / `hits:ok` log writes are gone. Instead each `/v/` request (unknown slugs included) logs one JSON line, `event: "hit"`, with slug, ok, reason, asn, org, country, ua, accept, ref and sec-fetch-site, to Workers Logs.
+- A counted click writes `clicks:` and `daily:`, plus `first:` once per link. Was 4 writes (clicks, daily, hits, hits:ok); a filtered hit was 2, now 0.
+- New rule, "own-site referer": a hit whose Referer host is or ends with one of our own domains isn't counted. The domains come from `LINK_HOSTS` and the host the link was served on, each minus its first label (`go.onezine.studio` → `onezine.studio`). YouTube, Google, Instagram, Facebook and workers.dev can never be own domains.
+- New rule, "within 3 min of link creation": `POST /add` for a YouTube video (new or existing link) writes `added:{videoId}` = time in ms, 5-minute TTL. A click on that video's links less than 3 minutes later isn't counted. Named links skip this rule. Costs one write per `/add` and one read per click.
+- Both rules only look at hits that would otherwise count. The live check, the `added:` read and the `clicks:` / `daily:` reads now run in one `Promise.all`.
+- `/hits` is read-only and shows the old logs frozen, under a note saying logging moved to Workers Logs.
+- The dashboard never displayed `bots:` (its Previews column is `prev:`, written by onezine-worker), so no dashboard change.
+- Existing inflated counts in KV are not corrected here.
+
 ## v30 — 9 December 2026
 - The Label suggestions are a dropdown drawn by the page, in the dashboard's own font, colours, border and radius, replacing v29's `<datalist>` (which Chrome drew as a black system box). The dashboard has no dark mode, so there is only the light style.
 - Opens on focus or click showing the selected destination's full list, most used first. Filters as you type; when nothing matches it shows a quiet "New label" hint instead of disappearing. Click or Enter picks, arrow keys move, Escape or a click outside closes. A × button clears the box. Nothing for "Other…".

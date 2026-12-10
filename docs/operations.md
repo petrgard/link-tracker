@@ -40,16 +40,22 @@ Tests (run from the repo root, each takes about a minute, prints `ok`/`FAIL` per
 test/v28-index-repair.sh         # re-submitting restores a link missing from the index; no -2 duplicates
 test/v29-label-suggestions.sh    # Label suggestions per destination, plus /add and v28 regressions
 test/v30-label-combobox.sh       # the Label dropdown: destination switch, keys, ×, ARIA, Other…
+test/v31-kv-writes.sh            # KV writes per hit, own-site referer, 3-minute quiet period after /add, /hits
 ```
 
 - `test/_dev.sh` holds the shared helpers: a temp folder for local KV, `wrangler dev` on port 8799 (override with `PORT=`), `DASHBOARD_KEY=testkey`, and `DESTINATIONS` set to OneZine and Project Finder. The temp folder is deleted when every check passes and kept (path printed in the log) when one fails.
+- `_dev.sh` also has `keys` (list every local KV key) and `DEV_VARS` (extra `--var` flags for `wrangler dev`, set before `start_dev`). The v31 test seeds `live:` for its fake video IDs, since the real oEmbed check would call them not public.
 - `_dev.sh` also has the form tests' shared seed (`seed_both`: links for OneZine and Project Finder) and jsdom helpers.
 - The v29 and v30 tests run the dashboard page's own script in jsdom (`test/v29-form.cjs`, `test/v30-form.cjs`) to drive the Label dropdown. jsdom checks behaviour, not looks: styling is checked by eye on the dashboard. jsdom is installed into the temp folder on each run, so it needs network access; nothing is added to the repo.
 - Creating a link makes one YouTube oEmbed request for the (fake) video ID; that's expected.
 
+## Hit logs (since v31)
+
+Every `/v/` request logs one JSON line to Workers Logs: Cloudflare dashboard → Workers → `link-tracker` → Logs (observability is on in `wrangler.toml`, `head_sampling_rate = 1`). Filter on `event = hit`; fields are slug, ok, reason, asn, org, country, ua, accept, ref, sec-fetch-site. Free plan: 200,000 events a day, kept 3 days. Nothing is written to KV for this any more; `/hits` shows the logs as they were frozen at v31. See `decisions/0004-hit-log-in-workers-logs.md`.
+
 ## Checking a link without counting a click
 
-`curl -sI https://go.onezine.studio/v/{slug}` — a non-HTML request is classed as a bot. An unknown slug also redirects (to `FALLBACK_URL`), so a redirect alone doesn't prove a link exists. To check registration, `POST /add` with the same video, destination and label: `existing: true` means it exists (and since v28, it's put back on the dashboard if missing).
+`curl -sI https://go.onezine.studio/v/{slug}` — a non-HTML request is classed as a bot and writes nothing to KV. Opening a link from one of our own pages (Referer on onezine.studio or petrgardian.com) or within 3 minutes of `POST /add` for its video doesn't count either (v31). Note the reverse: any `POST /add` for a video, including a re-submit to check or repair a link, mutes that video's clicks for the next 3 minutes. An unknown slug also redirects (to `FALLBACK_URL`), so a redirect alone doesn't prove a link exists. To check registration, `POST /add` with the same video, destination and label: `existing: true` means it exists (and since v28, it's put back on the dashboard if missing).
 
 ## Housekeeping
 

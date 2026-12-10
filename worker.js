@@ -2,6 +2,17 @@
  * Link Tracker — clicks, conversions, revenue
  * Single-file Cloudflare Worker. No build step, no dependencies.
  *
+ * v31 (10 December 2026): far fewer KV writes, and link checks no longer
+ * count. Hits that don't count write nothing: the bots:{slug} counter
+ * and the hits / hits:ok logs are gone, replaced by one JSON line per
+ * /v/ request in Workers Logs (Cloudflare → Workers → link-tracker →
+ * Logs). A counted click writes clicks: and daily: (plus first: once).
+ * Two new rules, applied only to hits that would otherwise count: a
+ * Referer on one of our own sites ("own-site referer"), and a click
+ * within 3 minutes of POST /add for that video ("within 3 min of link
+ * creation"; /add writes added:{videoId} with a 5-minute TTL). /hits
+ * still shows the old logs, frozen.
+ *
  * v30 (9 December 2026): the Label suggestions are a dropdown drawn by
  * the page in the dashboard's own style instead of the browser's
  * datalist box. It opens on focus showing the destination's full list,
@@ -39,7 +50,7 @@
  *   POST /stripe     Stripe webhook: checkout.session.completed
  *   POST /add        create a tracked link from a pasted YouTube URL
  *   POST /event      a conversion reported by another site of yours
- *   GET  /hits       password-gated log of recent hits and why each counted
+ *   GET  /hits       password-gated, read-only: the hit logs as frozen in v31
  *   GET  /dashboard  password-gated HTML report
  *   GET  /health     "ok"
  *   *                302 to FALLBACK_URL
@@ -72,15 +83,17 @@
  *                            every video, one key, refreshed every 6 hours
  *   yt:{video_id}            the same per video, before v26; left to expire
  *   daily:{slug}             the daily click trend, one key per link
- *   bots:{slug}              crawler hits, excluded from click counts
+ *   bots:{slug}              crawler hits, frozen since v31 (no longer written)
  *   prev:{slug}              previews generated (written by the main Worker)
  *   signup:{slug}            emails captured on another site of yours
  *   evt:{type}:{id}          idempotency marker for a reported event
  *   rev:{slug}               revenue by currency, minor units, one JSON key
  *   first:{slug}             date of the first human click
  *   index                    every slug, so the dashboard never lists
- *   hits                     the last 60 hits with the verdict on each
- *   hits:ok                  the last 60 hits that actually counted
+ *   hits                     the last 60 hits up to v30, frozen since v31
+ *   hits:ok                  the last 60 counted hits up to v30, frozen
+ *   added:{video_id}         ms timestamp of the last POST /add for the
+ *                            video, 5-minute TTL (v31 quiet period)
  *   live:{video_id}          whether the video is public yet
  *   kind:{slug}              optional group override: long, shorts, other
  *   seen:{session_id}        idempotency marker, 30-day TTL
@@ -133,12 +146,15 @@ export default {
 
     // Unknown slug: send the visitor somewhere useful rather than a dead
     // end. Not counted, because we can't attribute it to anything.
-    if (!destination) return redirect(env.FALLBACK_URL);
+    if (!destination) {
+      logHit(slug, { ...classify(request), ok: false, reason: "unknown link" });
+      return redirect(env.FALLBACK_URL);
+    }
 
     // Counted after the response is sent, so tracking can never slow down
     // or break the visitor's journey.
     const verdict = classify(request);
-    ctx.waitUntil(finishClick(env, slug, verdict));
+    ctx.waitUntil(finishClick(env, slug, verdict, url.hostname));
 
     const cookie = [slug, Date.now(), crypto.randomUUID().slice(0, 8)].join(".");
 
@@ -374,7 +390,8 @@ function classify(request) {
     country: cf.country || "",
     accept: accept.slice(0, 60),
     dest: request.headers.get("Sec-Fetch-Dest") || "",
-    ref: (request.headers.get("Referer") || "").slice(0, 80),
+    site: request.headers.get("Sec-Fetch-Site") || "",
+    ref: (request.headers.get("Referer") || "").slice(0, 200),
   };
 
   if (!ua) return { ...info, ok: false, reason: "no user agent" };
@@ -388,10 +405,72 @@ function classify(request) {
 
 /* ── hit log ────────────────────────────────────────────────────────── */
 
-// The last HIT_LOG hits, counted or not, in one key. This exists so a
-// phantom click can be identified from evidence instead of guesswork:
-// open /hits and read what actually arrived.
-const HIT_LOG = 60;
+// v31: one JSON line per /v/ request, in Workers Logs (Cloudflare →
+// Workers → link-tracker → Logs; kept 3 days on the free plan). Up to v30
+// this went to two KV keys, which cost two writes per hit and helped use
+// up the free plan's 1,000 writes a day. Filter the logs on event = hit.
+function logHit(slug, v) {
+  console.log(JSON.stringify({
+    event: "hit",
+    slug,
+    ok: v.ok,
+    reason: v.reason,
+    asn: v.asn,
+    org: v.org,
+    country: v.country,
+    ua: v.ua,
+    accept: v.accept,
+    ref: v.ref,
+    "sec-fetch-site": v.site,
+  }));
+}
+
+/* ── link checks ────────────────────────────────────────────────────── */
+
+// Opening every new link to check it looks exactly like a viewer: a real
+// browser on a home connection. On 10 December 2026 each link in a
+// rollout batch was opened twice within seconds of being created, once
+// with Referer www.youtube.com and once with Referer onezine.studio. Two
+// rules catch that, and run only on hits that would otherwise count.
+
+// 1. A Referer on one of our own sites. A viewer reaches a tracked link
+// from YouTube, Instagram or an app, never from our own pages. Our sites
+// are the domains of LINK_HOSTS and of the host the link was served on:
+// go.onezine.studio gives onezine.studio. DESTINATIONS is deliberately
+// not used, because a destination can be someone else's site (a YouTube
+// channel link would then stop counting YouTube clicks).
+const NEVER_OWN = /(^|\.)(youtube\.com|youtu\.be|google\.com|instagram\.com|facebook\.com)$/;
+
+function ownDomains(env, servedOn) {
+  const out = new Set();
+  for (const host of [...linkHosts(env), String(servedOn || "").toLowerCase()]) {
+    const parts = host.split(".").filter(Boolean);
+    if (parts.length < 2) continue; // localhost and the like
+    const base = parts.length > 2 ? parts.slice(1).join(".") : parts.join(".");
+    if (!NEVER_OWN.test(base) && !base.endsWith("workers.dev")) out.add(base);
+  }
+  return out;
+}
+
+function fromOwnSite(env, servedOn, referer) {
+  let host = "";
+  try {
+    host = new URL(referer).hostname.toLowerCase();
+  } catch {
+    return false;
+  }
+  for (const d of ownDomains(env, servedOn)) {
+    if (host === d || host.endsWith(`.${d}`)) return true;
+  }
+  return false;
+}
+
+// 2. A quiet period after POST /add. /add stamps added:{videoId} with the
+// time (5-minute TTL, so the key cleans itself up); a click on that
+// video's links within ADD_QUIET_MS of the stamp is the checker, not a
+// viewer. Video links only: a named link has no video ID.
+const ADD_QUIET_MS = 3 * 60 * 1000;
+const ADD_STAMP_TTL = 300;
 
 /* ── is the video public yet ────────────────────────────────────────── */
 
@@ -446,30 +525,37 @@ async function isLive(env, slug) {
 }
 
 // Everything that happens after the visitor has already been redirected.
-async function finishClick(env, slug, verdict) {
+// Only a counted click writes to KV (v31).
+async function finishClick(env, slug, verdict, servedOn) {
   let final = verdict;
-  if (final.ok && !(await isLive(env, slug))) {
-    final = { ...final, ok: false, reason: "video not public yet" };
+  let reads = null;
+
+  if (final.ok && final.ref && fromOwnSite(env, servedOn, final.ref)) {
+    final = { ...final, ok: false, reason: "own-site referer" };
   }
-  await Promise.all([
-    recordClick(env, slug, final.ok),
-    logHit(env, slug, final),
-  ]);
-}
 
-async function logHit(env, slug, verdict) {
-  const entry = { t: new Date().toISOString(), slug, ...verdict };
+  if (final.ok) {
+    const videoId = videoIdOf(slug);
+    // The live check, the quiet-period stamp and the click counters in
+    // one round. A rejected click wastes two reads; reads are cheap.
+    const [live, added, currentRaw, daily] = await Promise.all([
+      isLive(env, slug),
+      videoId ? env.TRACK_KV.get(`added:${videoId}`) : null,
+      env.TRACK_KV.get(`clicks:${slug}`),
+      env.TRACK_KV.get(`daily:${slug}`, "json"),
+    ]);
+    const addedAt = parseInt(added || "0", 10);
+    if (!live) {
+      final = { ...final, ok: false, reason: "video not public yet" };
+    } else if (addedAt && Date.now() - addedAt < ADD_QUIET_MS) {
+      final = { ...final, ok: false, reason: "within 3 min of link creation" };
+    } else {
+      reads = { currentRaw, daily };
+    }
+  }
 
-  const append = async (key) => {
-    const log = (await env.TRACK_KV.get(key, "json")) || [];
-    log.unshift(entry);
-    await env.TRACK_KV.put(key, JSON.stringify(log.slice(0, HIT_LOG)));
-  };
-
-  // One scanner sweeping every link twice a night fills a 60-row log in
-  // two days, so counted hits get their own, where they stay visible for
-  // weeks. The combined log is still there for diagnosing a filter.
-  await Promise.all([append("hits"), verdict.ok ? append("hits:ok") : null]);
+  logHit(slug, final);
+  if (final.ok) await recordClick(env, slug, reads);
 }
 
 /* ── clicks ─────────────────────────────────────────────────────────── */
@@ -481,12 +567,10 @@ function redirect(to) {
   });
 }
 
-async function recordClick(env, slug, human) {
-  // Crawler hits are counted separately rather than discarded, so the
-  // number is there if a click count ever looks wrong. They never touch
-  // the click totals, the daily trend, or the first-click date.
-  if (!human) return bump(env, `bots:${slug}`, 1);
-
+// A counted click: two writes, plus first: once per link. Uncounted hits
+// write nothing; up to v30 they bumped bots:{slug}, which nothing read.
+// clicks: and daily: were read by finishClick.
+async function recordClick(env, slug, { currentRaw, daily }) {
   const day = today();
   const key = `clicks:${slug}`;
 
@@ -494,10 +578,6 @@ async function recordClick(env, slug, human) {
   // per day meant the dashboard read fourteen of them for every link, and
   // a Worker may make only 1,000 KV calls per request, which put a hard
   // ceiling of about 38 links on the whole dashboard.
-  const [currentRaw, daily] = await Promise.all([
-    env.TRACK_KV.get(key),
-    env.TRACK_KV.get(`daily:${slug}`, "json"),
-  ]);
   const current = parseInt(currentRaw || "0", 10);
   const trend = daily || {};
   trend[day] = (trend[day] || 0) + 1;
@@ -996,6 +1076,14 @@ async function handleAdd(request, url, env) {
     return json({ error: "Destination must be a full https:// URL." }, 400);
   }
 
+  // v31: the link is about to be pasted and probably checked. Clicks on
+  // this video's links in the next 3 minutes don't count (see finishClick).
+  if (videoId) {
+    await env.TRACK_KV.put(`added:${videoId}`, String(Date.now()), {
+      expirationTtl: ADD_STAMP_TTL,
+    });
+  }
+
   // A video can carry a link to each of your sites. The first link on a
   // video keeps the bare video ID, so nothing already published changes;
   // a second link to a different destination gets a label appended.
@@ -1382,9 +1470,11 @@ async function handleHits(url, env) {
   tr.no .verdict { color:#b02a2a; }
   tr.no { opacity:.72; }
   .empty { color:var(--muted); padding:40px 0; text-align:center; }
+  p.moved { margin:0 0 16px; padding:12px 14px; border:1px solid var(--live); border-radius:4px; font-size:13px; }
 </style>
 </head><body><div class="wrap">
   <h1>Recent hits</h1>
+  <p class="moved">Hit logging moved to Workers Logs in v31 (10 December 2026): Cloudflare → Workers → link-tracker → Logs, filter on <code>event = hit</code>, kept 3 days. What follows is the old log, frozen when v31 went live; nothing is added to it.</p>
   <p class="lead">Newest first, times UTC. Of the last ${log.length} requests of any kind,
     ${counted} counted and ${log.length - counted} were filtered.
     <a class="back" href="/dashboard?key=${encodeURIComponent(key)}">Back to the tracker</a></p>
