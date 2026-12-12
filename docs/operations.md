@@ -57,6 +57,10 @@ Every `/v/` request logs one JSON line to Workers Logs: Cloudflare dashboard →
 
 `curl -sI https://go.onezine.studio/v/{slug}` — a non-HTML request is classed as a bot and writes nothing to KV. Opening a link from one of our own pages (Referer on onezine.studio or petrgardian.com) or within 3 minutes of `POST /add` for its video doesn't count either (v31). Note the reverse: any `POST /add` for a video, including a re-submit to check or repair a link, mutes that video's clicks for the next 3 minutes. An unknown slug also redirects (to `FALLBACK_URL`), so a redirect alone doesn't prove a link exists. To check registration, `POST /add` with the same video, destination and label: `existing: true` means it exists (and since v28, it's put back on the dashboard if missing).
 
+## One-off data jobs on production KV
+
+Scripts in `scripts/`, their input, backups and progress files in `data/` (see `data/README.md`). They run from the Mac through Wrangler (`npx wrangler kv ... --remote --namespace-id 398ce8bed4514b59aa322cec8f17c51a`), after checking `npx wrangler whoami` shows the account. The live Worker shares KV's free daily limits (1,000 writes, 1,000 deletes, 1,000 lists, per UTC day), so a job takes a per-run budget and resumes from its progress file across days. KV reads can lag a change by up to 60 seconds, so re-read after a minute when verifying. First used for the 12–13 December 2026 click corrections (`incidents/2026-12-10-kv-write-limit-and-link-check-clicks.md`, Aftermath).
+
 ## Housekeeping
 
 - Node.js 20 deprecation warning (seen on run #1) cleared on 9 December 2026: `actions/checkout@v7`, `cloudflare/wrangler-action@v4`. wrangler-action v4 defaults to Wrangler 4, so Wrangler is pinned to 3.90.0 to keep the deploy as it was. **Unverified:** that 3.90.0 is what v3 of the action installed; the Action log prints the Wrangler version. Moving to Wrangler 4 is a separate change (local tests already run on Wrangler 4).

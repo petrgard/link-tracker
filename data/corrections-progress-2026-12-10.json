@@ -1,0 +1,4430 @@
+{
+ "done": {
+  "JwEhELXwba0~projectpin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "keep",
+   "removed": 1,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   }
+  },
+  "QUH9klG6CZE": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "keep",
+   "removed": 1,
+   "before": {
+    "clicks": "3",
+    "daily": "{\"2026-12-01\":1,\"2026-12-02\":1,\"2026-12-04\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": "2",
+    "daily": "{\"2026-12-02\":1,\"2026-12-04\":1}",
+    "first": "2026-12-02"
+   }
+  },
+  "QUH9klG6CZE~pin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "keep",
+   "removed": 2,
+   "before": {
+    "clicks": "3",
+    "daily": "{\"2026-12-01\":2,\"2026-12-04\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   }
+  },
+  "QUH9klG6CZE~project": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "keep",
+   "removed": 1,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":1,\"2026-12-02\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   }
+  },
+  "QUH9klG6CZE~projectpin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "keep",
+   "removed": 1,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":1,\"2026-12-04\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   }
+  },
+  "_Qc1WGUQD7A~pin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "keep",
+   "removed": 1,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   }
+  },
+  "cXmD9TIsMuI": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "keep",
+   "removed": 2,
+   "before": {
+    "clicks": "408",
+    "daily": "{\"2026-12-07\":4,\"2026-12-08\":76,\"2026-12-09\":197,\"2026-12-10\":73,\"2026-12-11\":54,\"2026-12-12\":4}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": "406",
+    "daily": "{\"2026-12-07\":4,\"2026-12-08\":75,\"2026-12-09\":197,\"2026-12-10\":72,\"2026-12-11\":54,\"2026-12-12\":4}",
+    "first": "2026-12-07"
+   }
+  },
+  "cXmD9TIsMuI~pin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "keep",
+   "removed": 2,
+   "before": {
+    "clicks": "54",
+    "daily": "{\"2026-12-08\":13,\"2026-12-09\":23,\"2026-12-10\":10,\"2026-12-11\":8}",
+    "first": "2026-12-08"
+   },
+   "intended": {
+    "clicks": "52",
+    "daily": "{\"2026-12-08\":11,\"2026-12-09\":23,\"2026-12-10\":10,\"2026-12-11\":8}",
+    "first": "2026-12-08"
+   }
+  },
+  "cXmD9TIsMuI~project": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "keep",
+   "removed": 1,
+   "before": {
+    "clicks": "53",
+    "daily": "{\"2026-12-07\":1,\"2026-12-08\":12,\"2026-12-09\":30,\"2026-12-10\":5,\"2026-12-11\":5}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": "52",
+    "daily": "{\"2026-12-07\":1,\"2026-12-08\":11,\"2026-12-09\":30,\"2026-12-10\":5,\"2026-12-11\":5}",
+    "first": "2026-12-07"
+   }
+  },
+  "cXmD9TIsMuI~projectpin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "keep",
+   "removed": 2,
+   "before": {
+    "clicks": "10",
+    "daily": "{\"2026-12-08\":5,\"2026-12-09\":4,\"2026-12-11\":1}",
+    "first": "2026-12-08"
+   },
+   "intended": {
+    "clicks": "8",
+    "daily": "{\"2026-12-08\":4,\"2026-12-09\":3,\"2026-12-11\":1}",
+    "first": "2026-12-08"
+   }
+  },
+  "rz7H4DxifAA~pin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "keep",
+   "removed": 1,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-02\":1,\"2026-12-05\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   }
+  },
+  "-A5lQVQzzjE": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "-A5lQVQzzjE~pin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-10\":1}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "-A5lQVQzzjE~project": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "-A5lQVQzzjE~projectpin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "-fskyVyJ3Io~pin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "-fskyVyJ3Io~projectpin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "01v6Z8Le6CU": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "01v6Z8Le6CU~pin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "01v6Z8Le6CU~project": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "01v6Z8Le6CU~projectpin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "0u-CsLqhiUA": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-03\":1}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "0u-CsLqhiUA~pin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-03\":2}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "0u-CsLqhiUA~project": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-03\":1}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "0u-CsLqhiUA~projectpin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-03\":1}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "2F4aJOSEEGg": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "2F4aJOSEEGg~pin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "2F4aJOSEEGg~project": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "2F4aJOSEEGg~projectpin": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "2n3PSg-bt7A": {
+   "at": "2026-12-12T03:05:14.942Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-10\":1}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "2n3PSg-bt7A~pin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "2n3PSg-bt7A~projectpin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "2uJZnbrAQso~pin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "2uJZnbrAQso~project": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "2uJZnbrAQso~projectpin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "36flaYAQofk": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "36flaYAQofk~pin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "36flaYAQofk~project": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "36flaYAQofk~projectpin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "3pDqKNTikPE": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "3pDqKNTikPE~pin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-05\":2}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "3pDqKNTikPE~project": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "3pDqKNTikPE~projectpin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-05\":2}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "3t8wTRu9Kbo~pin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-03\":2}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "3t8wTRu9Kbo~project": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-03\":1}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "3tSzOGPWtcY": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "3tSzOGPWtcY~pin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-07\":2}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "3tSzOGPWtcY~project": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "3tSzOGPWtcY~projectpin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-07\":2}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "53Ys0b_HmTY~pin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "53Ys0b_HmTY~project": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "53Ys0b_HmTY~projectpin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "57fStAVYr-Y": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-10\":1}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "57fStAVYr-Y~project": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "57fStAVYr-Y~projectpin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "5vLFK9paLeQ": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-03\":2}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "5vLFK9paLeQ~pin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-03\":2}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "6LMaxn_e79k": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "6LMaxn_e79k~pin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "6LMaxn_e79k~projectpin": {
+   "at": "2026-12-12T03:05:19.456Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "7PV5VdsCcMg": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "7PV5VdsCcMg~pin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "7PV5VdsCcMg~project": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "7PV5VdsCcMg~projectpin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-07\":2}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "7RgNWROYgtI~pin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "7RgNWROYgtI~projectpin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "7pPFt3TR3Do": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "7pPFt3TR3Do~pin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "7pPFt3TR3Do~project": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "7pPFt3TR3Do~projectpin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-05\":2}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "8E1K7K5GesQ~project": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-03\":1}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "8ylKTafcsnQ": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "8ylKTafcsnQ~project": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "8ylKTafcsnQ~projectpin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "9Br-KSpj3Bo~pin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "9Br-KSpj3Bo~project": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "9Br-KSpj3Bo~projectpin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "9UqQ1vJkkjQ": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "9UqQ1vJkkjQ~pin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-06\":2}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "9UqQ1vJkkjQ~project": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "9UqQ1vJkkjQ~projectpin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-06\":2}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ADwWbcejcvk": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ADwWbcejcvk~pin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ADwWbcejcvk~project": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "AMfVfE-uDg4": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "AMfVfE-uDg4~pin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-06\":2}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "AMfVfE-uDg4~project": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "AMfVfE-uDg4~projectpin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-06\":2}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "BJPYztOwB-E~pin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "BJPYztOwB-E~projectpin": {
+   "at": "2026-12-12T03:05:22.459Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "BO3xMimkVI0": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "BO3xMimkVI0~pin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-07\":2}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "BO3xMimkVI0~project": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-07\":2}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "BO3xMimkVI0~projectpin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "BWUaOH4oNg0": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "BWUaOH4oNg0~pin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "BWUaOH4oNg0~project": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "BWUaOH4oNg0~projectpin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Bm-bNJ6CmyA": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Bm-bNJ6CmyA~pin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-05\":2}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Bm-bNJ6CmyA~project": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Bm-bNJ6CmyA~projectpin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-05\":2}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "C6HfhPFyLkA": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "C6HfhPFyLkA~pin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-06\":2}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "C6HfhPFyLkA~project": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "C6HfhPFyLkA~projectpin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Cq88Hl7Ww4k": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Cq88Hl7Ww4k~pin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Cq88Hl7Ww4k~project": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Cq88Hl7Ww4k~projectpin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "D_3unYW0Lz8": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "D_3unYW0Lz8~pin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "D_3unYW0Lz8~project": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "D_3unYW0Lz8~projectpin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Djbh44rZDSg": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Djbh44rZDSg~pin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Djbh44rZDSg~project": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Djbh44rZDSg~projectpin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "DkYYY1vl4VU~pin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "DkYYY1vl4VU~projectpin": {
+   "at": "2026-12-12T03:05:25.397Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "EAOfni3tEv4": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "EAOfni3tEv4~pin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "EAOfni3tEv4~project": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "EAOfni3tEv4~projectpin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "EganzNdQzwk": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "EganzNdQzwk~pin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "EganzNdQzwk~project": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "EganzNdQzwk~projectpin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "GUwRHZe5Vf4": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "GUwRHZe5Vf4~pin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "GUwRHZe5Vf4~project": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "GUwRHZe5Vf4~projectpin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "HM_6t-9s7Qs": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "HM_6t-9s7Qs~pin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "HM_6t-9s7Qs~project": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "HyrHBuRWxCU": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "HyrHBuRWxCU~pin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "HyrHBuRWxCU~project": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "HyrHBuRWxCU~projectpin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "IJouEFqhUQs": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "IJouEFqhUQs~pin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-06\":2}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "IJouEFqhUQs~project": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "IJouEFqhUQs~projectpin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "JwEhELXwba0": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "JwEhELXwba0~pin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "JwEhELXwba0~project": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "KxLwSJt5YvY": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-10\":1}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "KxLwSJt5YvY~project": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "KxLwSJt5YvY~projectpin": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "LLgSpxyKcTc": {
+   "at": "2026-12-12T03:05:28.567Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-07\":2}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "LLgSpxyKcTc~pin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "LLgSpxyKcTc~project": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "LLgSpxyKcTc~projectpin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Lmw_lEeZDlQ~pin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Lmw_lEeZDlQ~project": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Lmw_lEeZDlQ~projectpin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "M3XhxQaUWrs": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-05\":2}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "M3XhxQaUWrs~project": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "M3XhxQaUWrs~projectpin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "M9u4HA2JVqU~pin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "M9u4HA2JVqU~projectpin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "MguqL6Tu3nw~project": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-08\":2}",
+    "first": "2026-12-08"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "MyvGPjYqvlI~projectpin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-08\":2}",
+    "first": "2026-12-08"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "MzoJkkxxZfI": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "MzoJkkxxZfI~pin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "MzoJkkxxZfI~project": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "MzoJkkxxZfI~projectpin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "NJJUA_WlOwE": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "NJJUA_WlOwE~pin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "NJJUA_WlOwE~project": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "NJJUA_WlOwE~projectpin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "NhC-N8W2i3s~pin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "NhC-N8W2i3s~projectpin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "OIzt6KwBbV8": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "OIzt6KwBbV8~pin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "OIzt6KwBbV8~project": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "OIzt6KwBbV8~projectpin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "OS_T6GAjybI": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "OS_T6GAjybI~pin": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "OS_T6GAjybI~project": {
+   "at": "2026-12-12T03:05:31.624Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "OS_T6GAjybI~projectpin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "PjYCOcV-26Q": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "PjYCOcV-26Q~pin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-02\":2}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "PjYCOcV-26Q~project": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "PjYCOcV-26Q~projectpin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Q9zB_IvmZf4~pin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Q9zB_IvmZf4~projectpin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "QRFUlpIqqTs": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "QRFUlpIqqTs~pin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "QRFUlpIqqTs~project": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "QRFUlpIqqTs~projectpin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "R5wgKWR8NVA": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "R5wgKWR8NVA~pin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-05\":2}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "R5wgKWR8NVA~project": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "R5wgKWR8NVA~projectpin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "R8YmWyzLsD8": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "R8YmWyzLsD8~pin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "R8YmWyzLsD8~project": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "R8YmWyzLsD8~projectpin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-04\":2}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "RAbfUKAZ7-4~pin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-08\":2}",
+    "first": "2026-12-08"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "RAbfUKAZ7-4~project": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-08\":1}",
+    "first": "2026-12-08"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "S6QC23Rcv0A~pin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-08\":2}",
+    "first": "2026-12-08"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "S6QC23Rcv0A~projectpin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-08\":1}",
+    "first": "2026-12-08"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "SibBMk7zIr4": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "SibBMk7zIr4~pin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-05\":2}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "SibBMk7zIr4~project": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "SibBMk7zIr4~projectpin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "SjXZbFiL_cQ~pin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-03\":2}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "SjXZbFiL_cQ~projectpin": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-03\":1}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Uykmku4rZ-w": {
+   "at": "2026-12-12T03:05:34.638Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Uykmku4rZ-w~pin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-06\":2}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Uykmku4rZ-w~project": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-06\":2}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Uykmku4rZ-w~projectpin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-06\":2}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "VApMSv65Kxs~projectpin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-08\":2}",
+    "first": "2026-12-08"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ViYxyf3ERLM~project": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-03\":1}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ViYxyf3ERLM~projectpin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-03\":2}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "WZbPHDdiHNo": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "WZbPHDdiHNo~pin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-02\":2}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "WZbPHDdiHNo~project": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "WZbPHDdiHNo~projectpin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "XF5Z9QQ_V8s": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "XF5Z9QQ_V8s~pin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "XF5Z9QQ_V8s~project": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "XF5Z9QQ_V8s~projectpin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "XfVRd0MXAJ8": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "XfVRd0MXAJ8~pin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "XfVRd0MXAJ8~project": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "XfVRd0MXAJ8~projectpin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-07\":2}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "XwlmnfHfapI": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "XwlmnfHfapI~pin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "XwlmnfHfapI~project": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "XwlmnfHfapI~projectpin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-04\":1}",
+    "first": "2026-12-04"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "YXlSXdtu_B4": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-03\":2}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Z1-3ClLEHlc": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 3,
+   "before": {
+    "clicks": "3",
+    "daily": "{\"2026-12-03\":3}",
+    "first": "2026-12-03"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Zbg0JxmaPHU": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Zbg0JxmaPHU~pin": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-06\":2}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Zbg0JxmaPHU~project": {
+   "at": "2026-12-12T03:05:37.645Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-06\":2}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "Zbg0JxmaPHU~projectpin": {
+   "at": "2026-12-12T03:05:37.646Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-06\":2}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "_EpOso4WuYQ": {
+   "at": "2026-12-12T03:05:37.646Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-02\":2}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "_EpOso4WuYQ~pin": {
+   "at": "2026-12-12T03:05:37.646Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":2}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "_EpOso4WuYQ~project": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "_EpOso4WuYQ~projectpin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "_OP3L4bAurw~pin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "_OP3L4bAurw~project": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "_OP3L4bAurw~projectpin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "_Qc1WGUQD7A": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "_Qc1WGUQD7A~project": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "_Qc1WGUQD7A~projectpin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ahW7qfh4Gis": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-10\":1}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ahW7qfh4Gis~pin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-10\":1}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ahW7qfh4Gis~project": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-10\":1}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ahW7qfh4Gis~projectpin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ckrok6XyHF8~pin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ckrok6XyHF8~project": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ckrok6XyHF8~projectpin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "eE7_ymUf6AU~project": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-08\":1}",
+    "first": "2026-12-08"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "eFiF9MVCddE": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "eFiF9MVCddE~pin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "eFiF9MVCddE~project": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "eFiF9MVCddE~projectpin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "eYyzzK4OS-k": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "eYyzzK4OS-k~pin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "eYyzzK4OS-k~project": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "eYyzzK4OS-k~projectpin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-01\":2}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "f18Dg7IqoiQ": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "f18Dg7IqoiQ~pin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "f18Dg7IqoiQ~project": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "f18Dg7IqoiQ~projectpin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "fXEpzvb_RXw": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "fXEpzvb_RXw~pin": {
+   "at": "2026-12-12T03:05:40.552Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "fXEpzvb_RXw~project": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "fXEpzvb_RXw~projectpin": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-06\":1}",
+    "first": "2026-12-06"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "fybSUidZCsA": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-07\":2}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "fybSUidZCsA~pin": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "fybSUidZCsA~project": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "fybSUidZCsA~projectpin": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-07\":1}",
+    "first": "2026-12-07"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "h2V8TQOjG4Q": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "h2V8TQOjG4Q~pin": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "h2V8TQOjG4Q~project": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-02\":1}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "h2V8TQOjG4Q~projectpin": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-02\":2}",
+    "first": "2026-12-02"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "iIw7FHVGhWY~pin": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "iIw7FHVGhWY~projectpin": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ikHYF7-pZJk": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ikHYF7-pZJk~pin": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ikHYF7-pZJk~project": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "ikHYF7-pZJk~projectpin": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-01\":1}",
+    "first": "2026-12-01"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "jS0y4cw_at0": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-10\":1}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "jS0y4cw_at0~project": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "jS0y4cw_at0~projectpin": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-10\":2}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "kHLuKm1JnYk": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-08\":1}",
+    "first": "2026-12-08"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "krloIbd_fsE~pin": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 2,
+   "before": {
+    "clicks": "2",
+    "daily": "{\"2026-12-05\":2}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "krloIbd_fsE~project": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "krloIbd_fsE~projectpin": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-05\":1}",
+    "first": "2026-12-05"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  },
+  "lpKwaQhkDZM": {
+   "at": "2026-12-12T03:05:43.640Z",
+   "kind": "zero",
+   "removed": 1,
+   "before": {
+    "clicks": "1",
+    "daily": "{\"2026-12-10\":1}",
+    "first": "2026-12-10"
+   },
+   "intended": {
+    "clicks": null,
+    "daily": null,
+    "first": null
+   }
+  }
+ },
+ "pending": {},
+ "runs": [
+  {
+   "started": "2026-12-12T03:04:56.405Z",
+   "maxDeletes": 850,
+   "maxWrites": 60,
+   "dryRun": false,
+   "slugsDone": 294,
+   "clicksRemoved": 395,
+   "deletes": 849,
+   "writes": 27,
+   "stoppedBy": "deletes budget",
+   "finished": "2026-12-12T03:05:45.681Z",
+   "slugsLeft": 65
+  }
+ ]
+}

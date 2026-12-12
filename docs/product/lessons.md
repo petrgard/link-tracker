@@ -12,3 +12,4 @@ What running the single-tenant tracker has taught us that the product must accou
 - **Health checks don't prove versions.** `/health` answered `ok` for any version. → `/health` returns the deployed version / commit.
 - **Counters lose clicks under concurrency** (KV `bump()` read-modify-write). → Clicks are `INSERT`s (already in the plan).
 - **Bot traffic dominates.** Roughly 56 of 60 logged requests were automated (October). Publish gate caught pre-publish phantom clicks network filtering missed. → Both filters are core, not extras.
+- **Correcting counters afterwards is expensive.** Removing 484 link-check clicks from 359 links (December 2026) took about 1,050 KV deletes and writes, more than a day's free quota, so it was split over two UTC days with a backup and a resumable script. → Store each click as a row with its verdict and derive counts; a misjudged batch is then fixed by re-classifying rows, not by rewriting counters.

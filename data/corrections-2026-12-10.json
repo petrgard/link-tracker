@@ -1,0 +1,1090 @@
+{
+ "expect": {
+  "clicks": 484,
+  "links": 359
+ },
+ "generated": "2026-12-10",
+ "method": "Cloudflare zone request analytics for go.onezine.studio and go.petrgardian.com. A hit is a link check if it passed the v30 filters but either (a) came within 90 s after a POST /add while another link on the same video was hit within 60 s, or (b) fell in a 5-minute window where 4 or more different videos were hit. Per link per day, remove min(recorded daily count, flagged hits). Nothing outside the window is touched.",
+ "remove": {
+  "-A5lQVQzzjE": {
+   "2026-12-10": 2
+  },
+  "-A5lQVQzzjE~pin": {
+   "2026-12-10": 1
+  },
+  "-A5lQVQzzjE~project": {
+   "2026-12-10": 2
+  },
+  "-A5lQVQzzjE~projectpin": {
+   "2026-12-10": 2
+  },
+  "-fskyVyJ3Io~pin": {
+   "2026-12-01": 1
+  },
+  "-fskyVyJ3Io~projectpin": {
+   "2026-12-01": 1
+  },
+  "01v6Z8Le6CU": {
+   "2026-12-01": 1
+  },
+  "01v6Z8Le6CU~pin": {
+   "2026-12-01": 1
+  },
+  "01v6Z8Le6CU~project": {
+   "2026-12-01": 2
+  },
+  "01v6Z8Le6CU~projectpin": {
+   "2026-12-01": 1
+  },
+  "0u-CsLqhiUA": {
+   "2026-12-03": 1
+  },
+  "0u-CsLqhiUA~pin": {
+   "2026-12-03": 2
+  },
+  "0u-CsLqhiUA~project": {
+   "2026-12-03": 1
+  },
+  "0u-CsLqhiUA~projectpin": {
+   "2026-12-03": 1
+  },
+  "2F4aJOSEEGg": {
+   "2026-12-01": 1
+  },
+  "2F4aJOSEEGg~pin": {
+   "2026-12-01": 2
+  },
+  "2F4aJOSEEGg~project": {
+   "2026-12-01": 1
+  },
+  "2F4aJOSEEGg~projectpin": {
+   "2026-12-01": 1
+  },
+  "2n3PSg-bt7A": {
+   "2026-12-10": 1
+  },
+  "2n3PSg-bt7A~pin": {
+   "2026-12-10": 2
+  },
+  "2n3PSg-bt7A~projectpin": {
+   "2026-12-10": 2
+  },
+  "2uJZnbrAQso~pin": {
+   "2026-12-01": 1
+  },
+  "2uJZnbrAQso~project": {
+   "2026-12-01": 1
+  },
+  "2uJZnbrAQso~projectpin": {
+   "2026-12-01": 2
+  },
+  "36flaYAQofk": {
+   "2026-12-07": 1
+  },
+  "36flaYAQofk~pin": {
+   "2026-12-07": 1
+  },
+  "36flaYAQofk~project": {
+   "2026-12-07": 1
+  },
+  "36flaYAQofk~projectpin": {
+   "2026-12-07": 1
+  },
+  "3pDqKNTikPE": {
+   "2026-12-05": 1
+  },
+  "3pDqKNTikPE~pin": {
+   "2026-12-05": 2
+  },
+  "3pDqKNTikPE~project": {
+   "2026-12-05": 1
+  },
+  "3pDqKNTikPE~projectpin": {
+   "2026-12-05": 2
+  },
+  "3t8wTRu9Kbo~pin": {
+   "2026-12-03": 2
+  },
+  "3t8wTRu9Kbo~project": {
+   "2026-12-03": 1
+  },
+  "3tSzOGPWtcY": {
+   "2026-12-07": 1
+  },
+  "3tSzOGPWtcY~pin": {
+   "2026-12-07": 2
+  },
+  "3tSzOGPWtcY~project": {
+   "2026-12-07": 1
+  },
+  "3tSzOGPWtcY~projectpin": {
+   "2026-12-07": 2
+  },
+  "53Ys0b_HmTY~pin": {
+   "2026-12-01": 1
+  },
+  "53Ys0b_HmTY~project": {
+   "2026-12-01": 1
+  },
+  "53Ys0b_HmTY~projectpin": {
+   "2026-12-01": 1
+  },
+  "57fStAVYr-Y": {
+   "2026-12-10": 1
+  },
+  "57fStAVYr-Y~project": {
+   "2026-12-10": 2
+  },
+  "57fStAVYr-Y~projectpin": {
+   "2026-12-10": 2
+  },
+  "5vLFK9paLeQ": {
+   "2026-12-03": 2
+  },
+  "5vLFK9paLeQ~pin": {
+   "2026-12-03": 2
+  },
+  "6LMaxn_e79k": {
+   "2026-12-06": 1
+  },
+  "6LMaxn_e79k~pin": {
+   "2026-12-06": 1
+  },
+  "6LMaxn_e79k~projectpin": {
+   "2026-12-06": 1
+  },
+  "7PV5VdsCcMg": {
+   "2026-12-07": 1
+  },
+  "7PV5VdsCcMg~pin": {
+   "2026-12-07": 1
+  },
+  "7PV5VdsCcMg~project": {
+   "2026-12-07": 1
+  },
+  "7PV5VdsCcMg~projectpin": {
+   "2026-12-07": 2
+  },
+  "7RgNWROYgtI~pin": {
+   "2026-12-01": 1
+  },
+  "7RgNWROYgtI~projectpin": {
+   "2026-12-01": 1
+  },
+  "7pPFt3TR3Do": {
+   "2026-12-05": 1
+  },
+  "7pPFt3TR3Do~pin": {
+   "2026-12-05": 1
+  },
+  "7pPFt3TR3Do~project": {
+   "2026-12-05": 1
+  },
+  "7pPFt3TR3Do~projectpin": {
+   "2026-12-05": 2
+  },
+  "8E1K7K5GesQ~project": {
+   "2026-12-03": 1
+  },
+  "8ylKTafcsnQ": {
+   "2026-12-10": 2
+  },
+  "8ylKTafcsnQ~project": {
+   "2026-12-10": 2
+  },
+  "8ylKTafcsnQ~projectpin": {
+   "2026-12-10": 2
+  },
+  "9Br-KSpj3Bo~pin": {
+   "2026-12-01": 1
+  },
+  "9Br-KSpj3Bo~project": {
+   "2026-12-01": 1
+  },
+  "9Br-KSpj3Bo~projectpin": {
+   "2026-12-01": 2
+  },
+  "9UqQ1vJkkjQ": {
+   "2026-12-06": 1
+  },
+  "9UqQ1vJkkjQ~pin": {
+   "2026-12-06": 2
+  },
+  "9UqQ1vJkkjQ~project": {
+   "2026-12-06": 1
+  },
+  "9UqQ1vJkkjQ~projectpin": {
+   "2026-12-06": 2
+  },
+  "ADwWbcejcvk": {
+   "2026-12-05": 1
+  },
+  "ADwWbcejcvk~pin": {
+   "2026-12-05": 1
+  },
+  "ADwWbcejcvk~project": {
+   "2026-12-05": 1
+  },
+  "AMfVfE-uDg4": {
+   "2026-12-06": 1
+  },
+  "AMfVfE-uDg4~pin": {
+   "2026-12-06": 2
+  },
+  "AMfVfE-uDg4~project": {
+   "2026-12-06": 1
+  },
+  "AMfVfE-uDg4~projectpin": {
+   "2026-12-06": 2
+  },
+  "BJPYztOwB-E~pin": {
+   "2026-12-01": 2
+  },
+  "BJPYztOwB-E~projectpin": {
+   "2026-12-01": 1
+  },
+  "BO3xMimkVI0": {
+   "2026-12-07": 1
+  },
+  "BO3xMimkVI0~pin": {
+   "2026-12-07": 2
+  },
+  "BO3xMimkVI0~project": {
+   "2026-12-07": 2
+  },
+  "BO3xMimkVI0~projectpin": {
+   "2026-12-07": 1
+  },
+  "BWUaOH4oNg0": {
+   "2026-12-02": 1
+  },
+  "BWUaOH4oNg0~pin": {
+   "2026-12-02": 1
+  },
+  "BWUaOH4oNg0~project": {
+   "2026-12-02": 1
+  },
+  "BWUaOH4oNg0~projectpin": {
+   "2026-12-02": 1
+  },
+  "Bm-bNJ6CmyA": {
+   "2026-12-05": 1
+  },
+  "Bm-bNJ6CmyA~pin": {
+   "2026-12-05": 2
+  },
+  "Bm-bNJ6CmyA~project": {
+   "2026-12-05": 1
+  },
+  "Bm-bNJ6CmyA~projectpin": {
+   "2026-12-05": 2
+  },
+  "C6HfhPFyLkA": {
+   "2026-12-06": 1
+  },
+  "C6HfhPFyLkA~pin": {
+   "2026-12-06": 2
+  },
+  "C6HfhPFyLkA~project": {
+   "2026-12-06": 1
+  },
+  "C6HfhPFyLkA~projectpin": {
+   "2026-12-06": 1
+  },
+  "Cq88Hl7Ww4k": {
+   "2026-12-04": 2
+  },
+  "Cq88Hl7Ww4k~pin": {
+   "2026-12-04": 2
+  },
+  "Cq88Hl7Ww4k~project": {
+   "2026-12-04": 1
+  },
+  "Cq88Hl7Ww4k~projectpin": {
+   "2026-12-04": 1
+  },
+  "D_3unYW0Lz8": {
+   "2026-12-04": 2
+  },
+  "D_3unYW0Lz8~pin": {
+   "2026-12-04": 2
+  },
+  "D_3unYW0Lz8~project": {
+   "2026-12-04": 2
+  },
+  "D_3unYW0Lz8~projectpin": {
+   "2026-12-04": 1
+  },
+  "Djbh44rZDSg": {
+   "2026-12-04": 2
+  },
+  "Djbh44rZDSg~pin": {
+   "2026-12-04": 2
+  },
+  "Djbh44rZDSg~project": {
+   "2026-12-04": 1
+  },
+  "Djbh44rZDSg~projectpin": {
+   "2026-12-04": 2
+  },
+  "DkYYY1vl4VU~pin": {
+   "2026-12-01": 2
+  },
+  "DkYYY1vl4VU~projectpin": {
+   "2026-12-01": 1
+  },
+  "EAOfni3tEv4": {
+   "2026-12-04": 1
+  },
+  "EAOfni3tEv4~pin": {
+   "2026-12-04": 2
+  },
+  "EAOfni3tEv4~project": {
+   "2026-12-04": 1
+  },
+  "EAOfni3tEv4~projectpin": {
+   "2026-12-04": 1
+  },
+  "EganzNdQzwk": {
+   "2026-12-01": 1
+  },
+  "EganzNdQzwk~pin": {
+   "2026-12-01": 1
+  },
+  "EganzNdQzwk~project": {
+   "2026-12-01": 1
+  },
+  "EganzNdQzwk~projectpin": {
+   "2026-12-01": 2
+  },
+  "GUwRHZe5Vf4": {
+   "2026-12-01": 1
+  },
+  "GUwRHZe5Vf4~pin": {
+   "2026-12-01": 1
+  },
+  "GUwRHZe5Vf4~project": {
+   "2026-12-01": 2
+  },
+  "GUwRHZe5Vf4~projectpin": {
+   "2026-12-01": 1
+  },
+  "HM_6t-9s7Qs": {
+   "2026-12-06": 1
+  },
+  "HM_6t-9s7Qs~pin": {
+   "2026-12-06": 1
+  },
+  "HM_6t-9s7Qs~project": {
+   "2026-12-06": 1
+  },
+  "HyrHBuRWxCU": {
+   "2026-12-04": 2
+  },
+  "HyrHBuRWxCU~pin": {
+   "2026-12-04": 2
+  },
+  "HyrHBuRWxCU~project": {
+   "2026-12-04": 2
+  },
+  "HyrHBuRWxCU~projectpin": {
+   "2026-12-04": 2
+  },
+  "IJouEFqhUQs": {
+   "2026-12-06": 1
+  },
+  "IJouEFqhUQs~pin": {
+   "2026-12-06": 2
+  },
+  "IJouEFqhUQs~project": {
+   "2026-12-06": 1
+  },
+  "IJouEFqhUQs~projectpin": {
+   "2026-12-06": 1
+  },
+  "JwEhELXwba0": {
+   "2026-12-01": 1
+  },
+  "JwEhELXwba0~pin": {
+   "2026-12-01": 1
+  },
+  "JwEhELXwba0~project": {
+   "2026-12-01": 2
+  },
+  "JwEhELXwba0~projectpin": {
+   "2026-12-01": 1
+  },
+  "KxLwSJt5YvY": {
+   "2026-12-10": 1
+  },
+  "KxLwSJt5YvY~project": {
+   "2026-12-10": 2
+  },
+  "KxLwSJt5YvY~projectpin": {
+   "2026-12-10": 2
+  },
+  "LLgSpxyKcTc": {
+   "2026-12-07": 2
+  },
+  "LLgSpxyKcTc~pin": {
+   "2026-12-07": 1
+  },
+  "LLgSpxyKcTc~project": {
+   "2026-12-07": 1
+  },
+  "LLgSpxyKcTc~projectpin": {
+   "2026-12-07": 1
+  },
+  "Lmw_lEeZDlQ~pin": {
+   "2026-12-01": 1
+  },
+  "Lmw_lEeZDlQ~project": {
+   "2026-12-01": 1
+  },
+  "Lmw_lEeZDlQ~projectpin": {
+   "2026-12-01": 1
+  },
+  "M3XhxQaUWrs": {
+   "2026-12-05": 2
+  },
+  "M3XhxQaUWrs~project": {
+   "2026-12-05": 1
+  },
+  "M3XhxQaUWrs~projectpin": {
+   "2026-12-05": 1
+  },
+  "M9u4HA2JVqU~pin": {
+   "2026-12-01": 1
+  },
+  "M9u4HA2JVqU~projectpin": {
+   "2026-12-01": 2
+  },
+  "MguqL6Tu3nw~project": {
+   "2026-12-08": 2
+  },
+  "MyvGPjYqvlI~projectpin": {
+   "2026-12-08": 2
+  },
+  "MzoJkkxxZfI": {
+   "2026-12-01": 1
+  },
+  "MzoJkkxxZfI~pin": {
+   "2026-12-01": 1
+  },
+  "MzoJkkxxZfI~project": {
+   "2026-12-01": 1
+  },
+  "MzoJkkxxZfI~projectpin": {
+   "2026-12-01": 1
+  },
+  "NJJUA_WlOwE": {
+   "2026-12-04": 2
+  },
+  "NJJUA_WlOwE~pin": {
+   "2026-12-04": 2
+  },
+  "NJJUA_WlOwE~project": {
+   "2026-12-04": 1
+  },
+  "NJJUA_WlOwE~projectpin": {
+   "2026-12-04": 1
+  },
+  "NhC-N8W2i3s~pin": {
+   "2026-12-01": 2
+  },
+  "NhC-N8W2i3s~projectpin": {
+   "2026-12-01": 1
+  },
+  "OIzt6KwBbV8": {
+   "2026-12-02": 1
+  },
+  "OIzt6KwBbV8~pin": {
+   "2026-12-02": 1
+  },
+  "OIzt6KwBbV8~project": {
+   "2026-12-02": 1
+  },
+  "OIzt6KwBbV8~projectpin": {
+   "2026-12-02": 1
+  },
+  "OS_T6GAjybI": {
+   "2026-12-01": 1
+  },
+  "OS_T6GAjybI~pin": {
+   "2026-12-01": 1
+  },
+  "OS_T6GAjybI~project": {
+   "2026-12-01": 1
+  },
+  "OS_T6GAjybI~projectpin": {
+   "2026-12-01": 1
+  },
+  "PjYCOcV-26Q": {
+   "2026-12-02": 1
+  },
+  "PjYCOcV-26Q~pin": {
+   "2026-12-02": 2
+  },
+  "PjYCOcV-26Q~project": {
+   "2026-12-02": 1
+  },
+  "PjYCOcV-26Q~projectpin": {
+   "2026-12-02": 1
+  },
+  "Q9zB_IvmZf4~pin": {
+   "2026-12-01": 1
+  },
+  "Q9zB_IvmZf4~projectpin": {
+   "2026-12-01": 1
+  },
+  "QRFUlpIqqTs": {
+   "2026-12-02": 1
+  },
+  "QRFUlpIqqTs~pin": {
+   "2026-12-02": 1
+  },
+  "QRFUlpIqqTs~project": {
+   "2026-12-02": 1
+  },
+  "QRFUlpIqqTs~projectpin": {
+   "2026-12-02": 1
+  },
+  "QUH9klG6CZE": {
+   "2026-12-01": 1
+  },
+  "QUH9klG6CZE~pin": {
+   "2026-12-01": 2
+  },
+  "QUH9klG6CZE~project": {
+   "2026-12-01": 1
+  },
+  "QUH9klG6CZE~projectpin": {
+   "2026-12-01": 1
+  },
+  "R5wgKWR8NVA": {
+   "2026-12-05": 1
+  },
+  "R5wgKWR8NVA~pin": {
+   "2026-12-05": 2
+  },
+  "R5wgKWR8NVA~project": {
+   "2026-12-05": 1
+  },
+  "R5wgKWR8NVA~projectpin": {
+   "2026-12-05": 1
+  },
+  "R8YmWyzLsD8": {
+   "2026-12-04": 2
+  },
+  "R8YmWyzLsD8~pin": {
+   "2026-12-04": 2
+  },
+  "R8YmWyzLsD8~project": {
+   "2026-12-04": 1
+  },
+  "R8YmWyzLsD8~projectpin": {
+   "2026-12-04": 2
+  },
+  "RAbfUKAZ7-4~pin": {
+   "2026-12-08": 2
+  },
+  "RAbfUKAZ7-4~project": {
+   "2026-12-08": 1
+  },
+  "S6QC23Rcv0A~pin": {
+   "2026-12-08": 2
+  },
+  "S6QC23Rcv0A~projectpin": {
+   "2026-12-08": 1
+  },
+  "SibBMk7zIr4": {
+   "2026-12-05": 1
+  },
+  "SibBMk7zIr4~pin": {
+   "2026-12-05": 2
+  },
+  "SibBMk7zIr4~project": {
+   "2026-12-05": 1
+  },
+  "SibBMk7zIr4~projectpin": {
+   "2026-12-05": 1
+  },
+  "SjXZbFiL_cQ~pin": {
+   "2026-12-03": 2
+  },
+  "SjXZbFiL_cQ~projectpin": {
+   "2026-12-03": 1
+  },
+  "Uykmku4rZ-w": {
+   "2026-12-06": 1
+  },
+  "Uykmku4rZ-w~pin": {
+   "2026-12-06": 2
+  },
+  "Uykmku4rZ-w~project": {
+   "2026-12-06": 2
+  },
+  "Uykmku4rZ-w~projectpin": {
+   "2026-12-06": 2
+  },
+  "VApMSv65Kxs~projectpin": {
+   "2026-12-08": 2
+  },
+  "ViYxyf3ERLM~project": {
+   "2026-12-03": 1
+  },
+  "ViYxyf3ERLM~projectpin": {
+   "2026-12-03": 2
+  },
+  "WZbPHDdiHNo": {
+   "2026-12-02": 1
+  },
+  "WZbPHDdiHNo~pin": {
+   "2026-12-02": 2
+  },
+  "WZbPHDdiHNo~project": {
+   "2026-12-02": 1
+  },
+  "WZbPHDdiHNo~projectpin": {
+   "2026-12-02": 1
+  },
+  "XF5Z9QQ_V8s": {
+   "2026-12-05": 1
+  },
+  "XF5Z9QQ_V8s~pin": {
+   "2026-12-05": 1
+  },
+  "XF5Z9QQ_V8s~project": {
+   "2026-12-05": 1
+  },
+  "XF5Z9QQ_V8s~projectpin": {
+   "2026-12-05": 1
+  },
+  "XfVRd0MXAJ8": {
+   "2026-12-07": 1
+  },
+  "XfVRd0MXAJ8~pin": {
+   "2026-12-07": 1
+  },
+  "XfVRd0MXAJ8~project": {
+   "2026-12-07": 1
+  },
+  "XfVRd0MXAJ8~projectpin": {
+   "2026-12-07": 2
+  },
+  "XwlmnfHfapI": {
+   "2026-12-01": 1
+  },
+  "XwlmnfHfapI~pin": {
+   "2026-12-04": 1
+  },
+  "XwlmnfHfapI~project": {
+   "2026-12-01": 1
+  },
+  "XwlmnfHfapI~projectpin": {
+   "2026-12-04": 1
+  },
+  "YXlSXdtu_B4": {
+   "2026-12-03": 2
+  },
+  "Z1-3ClLEHlc": {
+   "2026-12-03": 3
+  },
+  "Zbg0JxmaPHU": {
+   "2026-12-06": 1
+  },
+  "Zbg0JxmaPHU~pin": {
+   "2026-12-06": 2
+  },
+  "Zbg0JxmaPHU~project": {
+   "2026-12-06": 2
+  },
+  "Zbg0JxmaPHU~projectpin": {
+   "2026-12-06": 2
+  },
+  "_EpOso4WuYQ": {
+   "2026-12-02": 2
+  },
+  "_EpOso4WuYQ~pin": {
+   "2026-12-02": 2
+  },
+  "_EpOso4WuYQ~project": {
+   "2026-12-02": 1
+  },
+  "_EpOso4WuYQ~projectpin": {
+   "2026-12-02": 1
+  },
+  "_OP3L4bAurw~pin": {
+   "2026-12-10": 2
+  },
+  "_OP3L4bAurw~project": {
+   "2026-12-10": 2
+  },
+  "_OP3L4bAurw~projectpin": {
+   "2026-12-10": 2
+  },
+  "_Qc1WGUQD7A": {
+   "2026-12-01": 1
+  },
+  "_Qc1WGUQD7A~pin": {
+   "2026-12-01": 1
+  },
+  "_Qc1WGUQD7A~project": {
+   "2026-12-01": 1
+  },
+  "_Qc1WGUQD7A~projectpin": {
+   "2026-12-01": 1
+  },
+  "ahW7qfh4Gis": {
+   "2026-12-10": 1
+  },
+  "ahW7qfh4Gis~pin": {
+   "2026-12-10": 1
+  },
+  "ahW7qfh4Gis~project": {
+   "2026-12-10": 1
+  },
+  "ahW7qfh4Gis~projectpin": {
+   "2026-12-10": 2
+  },
+  "cXmD9TIsMuI": {
+   "2026-12-08": 1,
+   "2026-12-10": 1
+  },
+  "cXmD9TIsMuI~pin": {
+   "2026-12-08": 2
+  },
+  "cXmD9TIsMuI~project": {
+   "2026-12-08": 1
+  },
+  "cXmD9TIsMuI~projectpin": {
+   "2026-12-08": 1,
+   "2026-12-09": 1
+  },
+  "ckrok6XyHF8~pin": {
+   "2026-12-01": 1
+  },
+  "ckrok6XyHF8~project": {
+   "2026-12-01": 1
+  },
+  "ckrok6XyHF8~projectpin": {
+   "2026-12-01": 2
+  },
+  "eE7_ymUf6AU~project": {
+   "2026-12-08": 1
+  },
+  "eFiF9MVCddE": {
+   "2026-12-07": 1
+  },
+  "eFiF9MVCddE~pin": {
+   "2026-12-07": 1
+  },
+  "eFiF9MVCddE~project": {
+   "2026-12-07": 1
+  },
+  "eFiF9MVCddE~projectpin": {
+   "2026-12-07": 1
+  },
+  "eYyzzK4OS-k": {
+   "2026-12-01": 1
+  },
+  "eYyzzK4OS-k~pin": {
+   "2026-12-01": 1
+  },
+  "eYyzzK4OS-k~project": {
+   "2026-12-01": 1
+  },
+  "eYyzzK4OS-k~projectpin": {
+   "2026-12-01": 2
+  },
+  "f18Dg7IqoiQ": {
+   "2026-12-01": 1
+  },
+  "f18Dg7IqoiQ~pin": {
+   "2026-12-01": 1
+  },
+  "f18Dg7IqoiQ~project": {
+   "2026-12-01": 1
+  },
+  "f18Dg7IqoiQ~projectpin": {
+   "2026-12-01": 1
+  },
+  "fXEpzvb_RXw": {
+   "2026-12-06": 1
+  },
+  "fXEpzvb_RXw~pin": {
+   "2026-12-06": 1
+  },
+  "fXEpzvb_RXw~project": {
+   "2026-12-06": 1
+  },
+  "fXEpzvb_RXw~projectpin": {
+   "2026-12-06": 1
+  },
+  "fybSUidZCsA": {
+   "2026-12-07": 2
+  },
+  "fybSUidZCsA~pin": {
+   "2026-12-07": 1
+  },
+  "fybSUidZCsA~project": {
+   "2026-12-07": 1
+  },
+  "fybSUidZCsA~projectpin": {
+   "2026-12-07": 1
+  },
+  "h2V8TQOjG4Q": {
+   "2026-12-02": 1
+  },
+  "h2V8TQOjG4Q~pin": {
+   "2026-12-02": 1
+  },
+  "h2V8TQOjG4Q~project": {
+   "2026-12-02": 1
+  },
+  "h2V8TQOjG4Q~projectpin": {
+   "2026-12-02": 2
+  },
+  "iIw7FHVGhWY~pin": {
+   "2026-12-01": 1
+  },
+  "iIw7FHVGhWY~projectpin": {
+   "2026-12-01": 1
+  },
+  "ikHYF7-pZJk": {
+   "2026-12-01": 1
+  },
+  "ikHYF7-pZJk~pin": {
+   "2026-12-01": 1
+  },
+  "ikHYF7-pZJk~project": {
+   "2026-12-01": 1
+  },
+  "ikHYF7-pZJk~projectpin": {
+   "2026-12-01": 1
+  },
+  "jS0y4cw_at0": {
+   "2026-12-10": 1
+  },
+  "jS0y4cw_at0~project": {
+   "2026-12-10": 2
+  },
+  "jS0y4cw_at0~projectpin": {
+   "2026-12-10": 2
+  },
+  "kHLuKm1JnYk": {
+   "2026-12-08": 1
+  },
+  "krloIbd_fsE~pin": {
+   "2026-12-05": 2
+  },
+  "krloIbd_fsE~project": {
+   "2026-12-05": 1
+  },
+  "krloIbd_fsE~projectpin": {
+   "2026-12-05": 1
+  },
+  "lpKwaQhkDZM": {
+   "2026-12-10": 1
+  },
+  "lpKwaQhkDZM~project": {
+   "2026-12-10": 2
+  },
+  "lpKwaQhkDZM~projectpin": {
+   "2026-12-10": 2
+  },
+  "nwNPQEzvO0g": {
+   "2026-12-01": 1
+  },
+  "nwNPQEzvO0g~pin": {
+   "2026-12-01": 1
+  },
+  "nwNPQEzvO0g~project": {
+   "2026-12-01": 1
+  },
+  "nwNPQEzvO0g~projectpin": {
+   "2026-12-01": 1
+  },
+  "psEVkB0JSa8": {
+   "2026-12-01": 1
+  },
+  "psEVkB0JSa8~pin": {
+   "2026-12-01": 1
+  },
+  "psEVkB0JSa8~project": {
+   "2026-12-01": 1
+  },
+  "psEVkB0JSa8~projectpin": {
+   "2026-12-01": 2
+  },
+  "qDCMiOwsdr0": {
+   "2026-12-06": 1
+  },
+  "qDCMiOwsdr0~pin": {
+   "2026-12-06": 1
+  },
+  "qDCMiOwsdr0~project": {
+   "2026-12-06": 2
+  },
+  "rBy4G8-EJFY": {
+   "2026-12-02": 1
+  },
+  "rBy4G8-EJFY~pin": {
+   "2026-12-02": 2
+  },
+  "rBy4G8-EJFY~project": {
+   "2026-12-02": 1
+  },
+  "rBy4G8-EJFY~projectpin": {
+   "2026-12-02": 2
+  },
+  "rhbh-W8DToM": {
+   "2026-12-08": 1
+  },
+  "rhbh-W8DToM~project": {
+   "2026-12-08": 1
+  },
+  "rnaRzhRoSrA": {
+   "2026-12-04": 2
+  },
+  "rnaRzhRoSrA~pin": {
+   "2026-12-04": 2
+  },
+  "rnaRzhRoSrA~project": {
+   "2026-12-04": 1
+  },
+  "rnaRzhRoSrA~projectpin": {
+   "2026-12-04": 2
+  },
+  "rz7H4DxifAA": {
+   "2026-12-02": 1
+  },
+  "rz7H4DxifAA~pin": {
+   "2026-12-02": 1
+  },
+  "rz7H4DxifAA~project": {
+   "2026-12-02": 2
+  },
+  "rz7H4DxifAA~projectpin": {
+   "2026-12-02": 2
+  },
+  "sUKe4LCd1P4": {
+   "2026-12-05": 1
+  },
+  "sUKe4LCd1P4~pin": {
+   "2026-12-05": 2
+  },
+  "sUKe4LCd1P4~projectpin": {
+   "2026-12-05": 1
+  },
+  "tfdjY2ddAz4": {
+   "2026-12-01": 1
+  },
+  "tfdjY2ddAz4~pin": {
+   "2026-12-01": 2
+  },
+  "tfdjY2ddAz4~project": {
+   "2026-12-01": 1
+  },
+  "tfdjY2ddAz4~projectpin": {
+   "2026-12-01": 2
+  },
+  "u38Y_EP6aEU~pin": {
+   "2026-12-01": 2
+  },
+  "u38Y_EP6aEU~project": {
+   "2026-12-01": 1
+  },
+  "u38Y_EP6aEU~projectpin": {
+   "2026-12-01": 1
+  },
+  "uDB3BS4M4AI": {
+   "2026-12-04": 1
+  },
+  "uDB3BS4M4AI~pin": {
+   "2026-12-04": 2
+  },
+  "uDB3BS4M4AI~project": {
+   "2026-12-04": 1
+  },
+  "uDB3BS4M4AI~projectpin": {
+   "2026-12-04": 1
+  },
+  "uUFX2vapMvk": {
+   "2026-12-07": 1
+  },
+  "uUFX2vapMvk~pin": {
+   "2026-12-07": 1
+  },
+  "uUFX2vapMvk~project": {
+   "2026-12-07": 1
+  },
+  "uUFX2vapMvk~projectpin": {
+   "2026-12-07": 2
+  },
+  "ujOY9Z3zpoU": {
+   "2026-12-04": 1
+  },
+  "ujOY9Z3zpoU~pin": {
+   "2026-12-04": 1
+  },
+  "ujOY9Z3zpoU~project": {
+   "2026-12-04": 1
+  },
+  "ujOY9Z3zpoU~projectpin": {
+   "2026-12-04": 1
+  },
+  "v3QBxnJ50vE": {
+   "2026-12-02": 1
+  },
+  "v3QBxnJ50vE~pin": {
+   "2026-12-02": 1
+  },
+  "v3QBxnJ50vE~project": {
+   "2026-12-02": 1
+  },
+  "v3QBxnJ50vE~projectpin": {
+   "2026-12-02": 2
+  },
+  "yW4BRDS5nB8": {
+   "2026-12-03": 1
+  },
+  "yW4BRDS5nB8~pin": {
+   "2026-12-03": 2
+  },
+  "yW4BRDS5nB8~projectpin": {
+   "2026-12-03": 1
+  },
+  "yeqAPE165zU": {
+   "2026-12-10": 1
+  },
+  "yeqAPE165zU~pin": {
+   "2026-12-10": 2
+  },
+  "yeqAPE165zU~project": {
+   "2026-12-10": 2
+  },
+  "z8vDZ86uU-o~pin": {
+   "2026-12-01": 2
+  },
+  "z8vDZ86uU-o~project": {
+   "2026-12-01": 1
+  },
+  "z8vDZ86uU-o~projectpin": {
+   "2026-12-01": 1
+  },
+  "zoeoq5wwpFg": {
+   "2026-12-07": 1
+  },
+  "zoeoq5wwpFg~pin": {
+   "2026-12-07": 1
+  },
+  "zoeoq5wwpFg~project": {
+   "2026-12-07": 2
+  },
+  "zoeoq5wwpFg~projectpin": {
+   "2026-12-07": 2
+  }
+ },
+ "window": "2026-12-01..2026-12-10 (UTC days)"
+}
